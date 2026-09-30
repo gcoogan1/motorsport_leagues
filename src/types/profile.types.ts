@@ -39,7 +39,7 @@ export type AvatarValue =
 // Profile table --> matches Supabase "profiles" table
 export type ProfileTable = {
   id: string;
-  created_at: string;
+  created_at?: string;
   username: string;
   game_type: GameType;
   account_id: string;

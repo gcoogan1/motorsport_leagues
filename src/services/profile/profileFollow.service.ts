@@ -39,12 +39,12 @@ export const unfollowProfileService = async (
 };
 
 // -- Check if following -- //
-export const isFollowingService = async (userId: string, profileId: string) => {
+export const isFollowingService = async (userId: string, profileId: string): Promise<boolean> => {
   if (!userId) return false;
 
   const { data } = await supabase
     .from("profile_follows")
-    .select("*")
+    .select("follower_account_id")
     .eq("follower_account_id", userId)
     .eq("following_id", profileId)
     .maybeSingle();

@@ -71,13 +71,16 @@ const syncLeagueSeasonDriverProfileSnapshot = async (
   };
 };
 
+// -- Profile Fields Constant -- //
+const PROFILE_FIELDS = "id, account_id, username, game_type, avatar_type, avatar_value";
+
 // -- Get Profiles by User ID -- //
 export const getProfilesByUserId = async (
   userId: string,
 ): Promise<GetProfilesResult> => {
   const { data, error } = await supabase
     .from("profiles")
-    .select("*")
+    .select(PROFILE_FIELDS)
     .eq("account_id", userId);
 
   if (error) {
@@ -114,16 +117,17 @@ export const isProfileUsernameAvailable = async (
     .from("profiles")
     .select("id")
     .ilike("username", username)
-    .eq("game_type", game_type);
+    .eq("game_type", game_type)
+    .limit(1);         // Crucial: Forces Postgres to stop searching immediately
 
   // If profileId is provided, exclude it from the check (allows owner to change capitalization)
   if (profileId) {
     query = query.neq("id", profileId);
   }
 
-  const { data, error } = await query;
+  const { data, error } = await query.maybeSingle(); // Avoids returning a heavy array structure
 
-  if (data && data.length > 0) {
+  if (data) {
     return {
       success: false,
       error: {
@@ -290,34 +294,48 @@ export const updateProfileAvatar = async ({
   accountId,
   avatar,
 }: UpdateAvatarPayload): Promise<CreateProfileResult> => {
-  // Fetch the old avatar to delete it if it's an upload
-  const { data: oldProfileData } = await supabase
+  // Fetch only the old avatar details instead of * to check if we need to clean up an old file
+  const { data: oldProfileData, error: fetchError } = await supabase
     .from("profiles")
     .select("avatar_type, avatar_value")
     .eq("id", profileId)
-    .single();
+    .maybeSingle(); // Better than single() if there's any chance a profile is missing
+
+  if (fetchError || !oldProfileData) {
+    return {
+      success: false,
+      error: {
+        message: fetchError?.message || "Profile not found",
+        code: "PROFILE_NOT_FOUND",
+        status: 404,
+      },
+    };
+  }
 
   let avatarType: "preset" | "upload";
   let avatarValue: string;
 
-  // ---- PRESET AVATAR ----
+  // ---- CASE A: PRESET AVATAR ----
   if (avatar.type === "preset") {
     avatarType = "preset";
     avatarValue = avatar.variant;
-  } // ---- UPLOADED AVATAR ----
+  }
+  // ---- CASE B: UPLOADED AVATAR ----
   else {
     avatarType = "upload";
 
+    // Compress and optimize image using utility
     const optimizedFile = await optimizeAvatar(avatar.file);
     const fileExt = optimizedFile.name.split(".").pop();
     const filePath = `${accountId}/${crypto.randomUUID()}.${fileExt}`;
 
+    // Upload with an aggressive cache policy since files use unique UUIDs
     const { error: uploadError } = await supabase.storage
       .from("avatars")
       .upload(filePath, optimizedFile, {
         upsert: true,
         contentType: optimizedFile.type,
-        cacheControl: "31536000", // 1 year, since each upload gets a unique UUID filename
+        cacheControl: "31536000", // 1 year in seconds
       });
 
     if (uploadError) {
@@ -334,39 +352,42 @@ export const updateProfileAvatar = async ({
     avatarValue = filePath;
   }
 
-  // Delete old avatar if it was an upload and we're either switching to preset or uploading new image
-  if (oldProfileData && (avatar.type === "preset" || avatarType === "upload")) {
-    await deleteOldAvatarIfUpload(oldProfileData.avatar_type, oldProfileData.avatar_value);
-  }
-
-  // ---- UPDATE PROFILE ----
-  const { data, error } = await supabase
+  // ---- UPDATE DATABASE ----
+  const { data, error: updateError } = await supabase
     .from("profiles")
     .update({
       avatar_type: avatarType,
       avatar_value: avatarValue,
     })
     .eq("id", profileId)
-    .select()
+    .select(PROFILE_FIELDS) // Optimized: Returns only requested UI fields
     .single();
 
-  if (error) {
+  if (updateError) {
+    // Cleanup the newly uploaded file if the database transaction failed
+    if (avatarType === "upload") {
+      await deleteOldAvatarIfUpload("upload", avatarValue);
+    }
     return {
       success: false,
       error: {
-        message: error.message,
-        code: error.code || "AVATAR_UPDATE_FAILED",
+        message: updateError.message,
+        code: updateError.code || "AVATAR_UPDATE_FAILED",
         status: 500,
       },
     };
   }
 
-  // ---- RESOLVE PUBLIC URL FOR UPLOADS ----
-  const resolvedAvatar = resolveAvatarValue(
-    avatarType,
-    avatarValue,
-  );
+  // ---- CLEANUP & RETURNING DATA ----
+  // If the update succeeded, safely delete the previous avatar if it was an uploaded file
+  if (oldProfileData.avatar_value !== avatarValue) {
+    await deleteOldAvatarIfUpload(oldProfileData.avatar_type, oldProfileData.avatar_value);
+  }
 
+  // Resolve file paths to concrete browser public URLs
+  const resolvedAvatar = resolveAvatarValue(avatarType, avatarValue);
+
+  // Sync snapshot changes down to denormalized driver table
   const driverAvatarSync = await syncLeagueSeasonDriverProfileSnapshot(profileId, {
     avatar_type: avatarType,
     avatar_value: resolvedAvatar,
@@ -844,5 +865,3 @@ export const getProfileStats = async (profileId: string) => {
     };
   }
 };
-
-
