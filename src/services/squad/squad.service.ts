@@ -8,6 +8,7 @@ import type {
   EditSquadNamePayload,
   EditSquadNameResult,
   GetSquadsResult,
+  SquadTable,
 } from "@/types/squad.types";
 import { normalizeName } from "@/utils/normalizeName";
 import { optimizeLargeImage } from "@/utils/optimizeImage";
@@ -50,54 +51,11 @@ const deleteOldBannerIfUpload = async (
 export const getSquadsByAccountId = async (
   accountId: string,
 ): Promise<GetSquadsResult> => {
-  // Step 1: Get all profile IDs belonging to this account
-  const { data: profiles, error: profilesError } = await supabase
-    .from("profiles")
-    .select("id")
-    .eq("account_id", accountId);
-
-  if (profilesError) {
-    return {
-      success: false,
-      error: {
-        message: profilesError.message,
-        code: profilesError.code || "SERVER_ERROR",
-        status: 500,
-      },
-    };
-  }
-
-  if (!profiles.length) return { success: true, data: [] };
-
-  const profileIds = profiles.map((p) => p.id);
-
-  // Step 2: Get squad IDs where any profile has a founder role
-  const { data: founderMembers, error: membersError } = await supabase
-    .from("squad_members")
-    .select("squad_id")
-    .in("profile_id", profileIds)
-    .eq("role", "founder");
-
-  if (membersError) {
-    return {
-      success: false,
-      error: {
-        message: membersError.message,
-        code: membersError.code || "SERVER_ERROR",
-        status: 500,
-      },
-    };
-  }
-
-  if (!founderMembers.length) return { success: true, data: [] };
-
-  const squadIds = [...new Set(founderMembers.map((m) => m.squad_id))];
-
-  // Step 3: Fetch the squads
-  const { data, error } = await supabase
-    .from("squads")
-    .select("*, squad_members(count)")
-    .in("id", squadIds);
+  // Call the RPC function to get squads by account ID and returns joined squad data (profile and squad members)
+  const { data: rpcData, error } = await supabase.rpc(
+    "get_squads_by_account_id",
+    { account_id_param: accountId },
+  );
 
   if (error) {
     return {
@@ -110,11 +68,12 @@ export const getSquadsByAccountId = async (
     };
   }
 
+  const squads = (rpcData ?? []) as SquadTable[];
+
   return {
     success: true,
-    data: data.map((squad) => ({
+    data: squads.map((squad) => ({
       ...squad,
-      member_count: squad.squad_members?.[0]?.count ?? 0,
       banner_value: resolveBannerValue(squad.banner_type, squad.banner_value),
     })),
   };
@@ -125,46 +84,14 @@ export const getSquadsByFounderProfileId = async (
   founderProfileId: string,
   signal?: AbortSignal,
 ): Promise<GetSquadsResult> => {
-  // Step 1: Get squad IDs where this profile has a founder role
-  let membersQuery = supabase
-    .from("squad_members")
-    .select("squad_id")
-    .eq("profile_id", founderProfileId)
-    .eq("role", "founder");
+  let query = supabase.rpc("get_squads_by_profile_id", {
+    profile_id_param: founderProfileId,
+    founder_only_param: true,
+  });
 
-  if (signal) membersQuery = membersQuery.abortSignal(signal);
+  if (signal) query = query.abortSignal(signal);
 
-  const { data: memberRows, error: membersError } = await membersQuery;
-
-  if (membersError) {
-    if (
-      membersError.code === "ABORT" || membersError.message?.includes("abort")
-    ) {
-      return { success: true, data: [] };
-    }
-    return {
-      success: false,
-      error: {
-        message: membersError.message,
-        code: membersError.code || "SERVER_ERROR",
-        status: 500,
-      },
-    };
-  }
-
-  if (!memberRows.length) return { success: true, data: [] };
-
-  const squadIds = memberRows.map((m) => m.squad_id);
-
-  // Step 2: Fetch the squads
-  let squadsQuery = supabase
-    .from("squads")
-    .select("*, squad_members(count)")
-    .in("id", squadIds);
-
-  if (signal) squadsQuery = squadsQuery.abortSignal(signal);
-
-  const { data, error } = await squadsQuery;
+  const { data: rpcData, error } = await query;
 
   if (error) {
     if (error.code === "ABORT" || error.message?.includes("abort")) {
@@ -180,11 +107,12 @@ export const getSquadsByFounderProfileId = async (
     };
   }
 
+  const squads = (rpcData ?? []) as SquadTable[];
+
   return {
     success: true,
-    data: data.map((squad) => ({
+    data: squads.map((squad) => ({
       ...squad,
-      member_count: squad.squad_members?.[0]?.count ?? 0,
       banner_value: resolveBannerValue(squad.banner_type, squad.banner_value),
     })),
   };
@@ -195,45 +123,14 @@ export const getSquadsByProfileId = async (
   profileId: string,
   signal?: AbortSignal,
 ): Promise<GetSquadsResult> => {
-  // Step 1: Get squad IDs where this profile has a founder role
-  let membersQuery = supabase
-    .from("squad_members")
-    .select("squad_id")
-    .eq("profile_id", profileId);
+  let query = supabase.rpc("get_squads_by_profile_id", {
+    profile_id_param: profileId,
+    founder_only_param: false,
+  });
 
-  if (signal) membersQuery = membersQuery.abortSignal(signal);
+  if (signal) query = query.abortSignal(signal);
 
-  const { data: memberRows, error: membersError } = await membersQuery;
-
-  if (membersError) {
-    if (
-      membersError.code === "ABORT" || membersError.message?.includes("abort")
-    ) {
-      return { success: true, data: [] };
-    }
-    return {
-      success: false,
-      error: {
-        message: membersError.message,
-        code: membersError.code || "SERVER_ERROR",
-        status: 500,
-      },
-    };
-  }
-
-  if (!memberRows.length) return { success: true, data: [] };
-
-  const squadIds = memberRows.map((m) => m.squad_id);
-
-  // Step 2: Fetch the squads
-  let squadsQuery = supabase
-    .from("squads")
-    .select("*, squad_members(count)")
-    .in("id", squadIds);
-
-  if (signal) squadsQuery = squadsQuery.abortSignal(signal);
-
-  const { data, error } = await squadsQuery;
+  const { data: rpcData, error } = await query;
 
   if (error) {
     if (error.code === "ABORT" || error.message?.includes("abort")) {
@@ -249,11 +146,12 @@ export const getSquadsByProfileId = async (
     };
   }
 
+  const squads = (rpcData ?? []) as SquadTable[];
+
   return {
     success: true,
-    data: data.map((squad) => ({
+    data: squads.map((squad) => ({
       ...squad,
-      member_count: squad.squad_members?.[0]?.count ?? 0,
       banner_value: resolveBannerValue(squad.banner_type, squad.banner_value),
     })),
   };
