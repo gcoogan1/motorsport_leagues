@@ -10,6 +10,7 @@ import { useModal } from "@/providers/modal/useModal";
 import { usePanel } from "@/providers/panel/usePanel";
 import type { AppDispatch, RootState } from "@/store";
 import { getLeagueByIdThunk } from "@/store/leagues/league.thunk";
+import { clearResultsDraftsForSeason } from "@/store/results/resultsDraft.slice";
 import { useLeagueSeasons } from "@/rtkQuery/hooks/queries/useLeagues";
 import ManageIcon from "@assets/Icon/Manage.svg?react";
 import DropdownIcon from "@assets/Icon/Dropdown.svg?react";
@@ -217,6 +218,9 @@ const LeagueManagment = () => {
       <UnsavedChanges
         onDiscard={() => {
           setHasUnsavedChanges(false);
+          if (activeSection === "enter-results" && activeSeasonData) {
+            dispatch(clearResultsDraftsForSeason(activeSeasonData.id));
+          }
           closePanel();
           action();
         }}

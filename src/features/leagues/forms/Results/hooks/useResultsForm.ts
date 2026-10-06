@@ -1,12 +1,20 @@
 import { useCallback, useEffect, useRef, type Dispatch, type SetStateAction } from "react";
 import { useFieldArray, useForm, useWatch } from "react-hook-form";
+import { useDispatch, useSelector } from "react-redux";
 import { useGetResultBySessionId } from "@/rtkQuery/hooks/queries/useResults";
+import type { AppDispatch, RootState } from "@/store";
+import {
+  clearResultsDraft,
+  getResultsDraftKey,
+  setResultsDraft,
+} from "@/store/results/resultsDraft.slice";
 import type { SessionType } from "@/types/results.types";
 import type { ResultsFormValues } from "../Results.util";
 
 // Hook for managing the results form, including handling session-specific data and form state updates.
 
 type UseResultsFormParams = {
+  seasonId: string;
   effectiveDivisionId: string;
   effectiveRoundId: string;
   effectiveEventId: string;
@@ -19,6 +27,7 @@ type UseResultsFormParams = {
 };
 
 const useResultsForm = ({
+  seasonId,
   effectiveDivisionId,
   effectiveRoundId,
   effectiveEventId,
@@ -30,7 +39,14 @@ const useResultsForm = ({
   onDirtyChange,
 }: UseResultsFormParams) => {
   // Load the saved rows for the active session and initialize the form.
+  const dispatch = useDispatch<AppDispatch>();
   const loadedSessionKey = useRef("");
+  const draftKey = effectiveSessionId && effectiveSessionType
+    ? getResultsDraftKey(seasonId, effectiveSessionId, effectiveSessionType)
+    : "";
+  const sessionDraft = useSelector((state: RootState) =>
+    draftKey ? state.resultsDraft.bySession[draftKey] : undefined,
+  );
   const resultsBySession = useGetResultBySessionId(effectiveSessionId);
   const formMethods = useForm<ResultsFormValues>({
     defaultValues: {
@@ -61,6 +77,10 @@ const useResultsForm = ({
 
   const watchedResults = useWatch({ control, name: "results" }) ?? [];
   const watchedFastestLap = useWatch({ control, name: "fastestLap" }) ?? [];
+  const watchedValues = JSON.stringify({
+    results: watchedResults,
+    fastestLap: watchedFastestLap,
+  });
 
   // Clear rows when selections change; reloadAfterSave allows the query to hydrate again.
   const resetResultForm = useCallback(() => {
@@ -70,7 +90,10 @@ const useResultsForm = ({
 
   const reloadAfterSave = useCallback(() => {
     loadedSessionKey.current = "";
-  }, []);
+    if (draftKey) {
+      dispatch(clearResultsDraft(draftKey));
+    }
+  }, [dispatch, draftKey]);
 
   // Keep the parent informed so it can guard navigation when edits are pending.
   useEffect(() => {
@@ -148,8 +171,54 @@ const useResultsForm = ({
       { results: mappedRows, fastestLap: mappedFastestLap },
       { keepDirty: false, keepTouched: false },
     );
+
+    if (sessionDraft) {
+      reset(sessionDraft.values, { keepDefaultValues: true, keepTouched: false });
+    }
+
     loadedSessionKey.current = sessionKey;
-  }, [effectiveSessionId, effectiveSessionType, reset, resultsBySession.currentData]);
+  }, [
+    effectiveSessionId,
+    effectiveSessionType,
+    reset,
+    resultsBySession.currentData,
+    sessionDraft,
+  ]);
+
+  useEffect(() => {
+    if (!draftKey || !effectiveSessionId || !effectiveSessionType) {
+      return;
+    }
+
+    const sessionKey = `${effectiveSessionId}:${effectiveSessionType}`;
+
+    if (loadedSessionKey.current !== sessionKey) {
+      return;
+    }
+
+    if (!isDirty) {
+      dispatch(clearResultsDraft(draftKey));
+      return;
+    }
+
+    dispatch(setResultsDraft({
+      key: draftKey,
+      draft: {
+        seasonId,
+        sessionId: effectiveSessionId,
+        sessionType: effectiveSessionType,
+        values: JSON.parse(watchedValues) as ResultsFormValues,
+      },
+    }));
+  }, [
+    dispatch,
+    draftKey,
+    effectiveSessionId,
+    effectiveSessionType,
+    isDirty,
+    seasonId,
+    watchedValues,
+  ]);
 
   return {
     formMethods,

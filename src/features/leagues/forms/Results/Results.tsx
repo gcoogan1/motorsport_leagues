@@ -73,6 +73,7 @@ const Results = ({ seasonData, onDirtyChange }: ResultsProps) => {
     resetResultForm,
     reloadAfterSave,
   } = useResultsForm({
+    seasonId: seasonData.id,
     effectiveDivisionId,
     effectiveRoundId,
     effectiveEventId,

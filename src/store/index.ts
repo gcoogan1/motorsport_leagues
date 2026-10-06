@@ -3,6 +3,7 @@ import accountReducer from "./account/account.slice";
 import leagueReducer from "./leagues/league.slice";
 import profileReducer from "./profile/profile.slice";
 import squadReducer from "./squads/squad.slice";
+import resultsDraftReducer from "./results/resultsDraft.slice";
 import { eventApi } from "../rtkQuery/API/eventApi";
 import { leagueApi } from "../rtkQuery/API/leagueApi";
 import { notificationApi } from "../rtkQuery/API/notificationApi";
@@ -21,6 +22,7 @@ export const store = configureStore({
     league: leagueReducer,
     profile: profileReducer,
     squad: squadReducer,
+    resultsDraft: resultsDraftReducer,
     [eventApi.reducerPath]: eventApi.reducer,
     [leagueApi.reducerPath]: leagueApi.reducer,
     [notificationApi.reducerPath]: notificationApi.reducer,
