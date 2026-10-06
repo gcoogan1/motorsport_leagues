@@ -10,6 +10,7 @@ import {
   getResultsPerTeamId,
   getResultsWithDetailsByDriverId,
   getResultsWithDetailsPerTeamId,
+  saveSessionResults,
   updateResult,
 } from "@/services/event/results.service";
 import type {
@@ -20,6 +21,8 @@ import type {
   GetResultsResponse,
   NormalizedResultsTable,
   ResultsTable,
+  SaveSessionResultsPayload,
+  SaveSessionResultsResponse,
   UpdateResultsPayload,
   UpdateResultsResponse,
 } from "@/types/results.types";
@@ -328,6 +331,34 @@ export const resultsApi = createApi({
       },
       invalidatesTags: (_result, _error, id) => [{ type: "Result", id }],
     }),
+    saveSessionResults: builder.mutation<
+      Extract<SaveSessionResultsResponse, { success: true }>["data"],
+      SaveSessionResultsPayload
+    >({
+      queryFn: async (payload) => {
+        try {
+          const result = await saveSessionResults(payload);
+
+          if (!result.success) {
+            return {
+              error: {
+                status: result.error.status,
+                data: result.error,
+              },
+            };
+          }
+
+          return { data: result.data };
+        } catch (error) {
+          return { error };
+        }
+      },
+      invalidatesTags: (result, _error, { sessionId }) => [
+        { type: "Result", id: `session-${sessionId}` },
+        ...(result?.upserted.flatMap(getResultTags) ?? []),
+        ...(result?.deleted.flatMap(getResultTags) ?? []),
+      ],
+    }),
   }),
 });
 
@@ -344,4 +375,5 @@ export const {
   useCreateResultMutation,
   useUpdateResultMutation,
   useDeleteResultMutation,
+  useSaveSessionResultsMutation,
 } = resultsApi;

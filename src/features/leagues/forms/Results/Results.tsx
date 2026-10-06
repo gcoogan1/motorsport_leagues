@@ -38,13 +38,18 @@ import {
   useLeagueSeasonDivisionTeams,
 } from "@/rtkQuery/hooks/queries/useLeagueSeasonDivisions";
 import { useGetResultBySessionId } from "@/rtkQuery/hooks/queries/useResults";
-import { useCreateResult, useDeleteResult, useUpdateResult } from "@/rtkQuery/hooks/mutations/useResultMutation";
+import { useSaveSessionResults } from "@/rtkQuery/hooks/mutations/useResultMutation";
 import { useRounds } from "@/rtkQuery/hooks/queries/useRounds";
 import type { LeagueSeasonTable } from "@/types/league.types";
-import type { CreateResultsPayload, SessionType } from "@/types/results.types";
+import type { CreateResultsPayload, ResultsTable, SessionType } from "@/types/results.types";
 import { handleSupabaseError } from "@/utils/handleSupabaseErrors";
 import { withMinDelay } from "@/utils/withMinDelay";
-import { SESSION_TYPE_LABEL, type ResultsFormValues, type ResultFormRow, RESULT_TABLE_STYLE } from "./Results.util";
+import {
+  SESSION_TYPE_LABEL,
+  type ResultsFormValues,
+  type ResultFormRow,
+  RESULT_TABLE_STYLE,
+} from "./Results.util";
 import RaceTimeInput from "@/components/Inputs/RaceTimeInput/RaceTimeInput";
 import { formatEventDate } from "@/utils/dates";
 import { convertGameTypeToFullName } from "@/utils/convertGameTypes";
@@ -204,9 +209,7 @@ const Results = ({ seasonData, onDirtyChange }: ResultsProps) => {
 
   // -- Results for the Selected Session -- //
   const resultsBySession = useGetResultBySessionId(effectiveSessionId);
-  const [createResult] = useCreateResult();
-  const [updateResult] = useUpdateResult();
-  const [deleteResult] = useDeleteResult();
+  const [saveSessionResults] = useSaveSessionResults();
 
   // -- Form Methods -- //
 
@@ -333,6 +336,7 @@ const Results = ({ seasonData, onDirtyChange }: ResultsProps) => {
       },
       { keepDirty: false, keepTouched: false },
     );
+
     loadedSessionKey.current = sessionKey;
   }, [effectiveSessionId, effectiveSessionType, reset, resultsBySession.currentData]);
 
@@ -536,8 +540,7 @@ const Results = ({ seasonData, onDirtyChange }: ResultsProps) => {
       .filter((result) => !currentResultIds.has(result.id))
       .map((result) => result.id);
 
-    const creates: CreateResultsPayload[] = [];
-    const updates: Array<{ id: string; payload: Partial<CreateResultsPayload> }> = [];
+    const rowsToUpsert: Array<CreateResultsPayload & { id?: string }> = [];
 
     currentResults.forEach((row, index) => {
       const payload = buildPayload(row, index + 1, false);
@@ -547,14 +550,14 @@ const Results = ({ seasonData, onDirtyChange }: ResultsProps) => {
       }
 
       if (!row.resultId) {
-        creates.push(payload);
+        rowsToUpsert.push(payload);
         return;
       }
 
       const persistedResult = persistedById.get(row.resultId);
 
       if (!persistedResult) {
-        creates.push(payload);
+        rowsToUpsert.push(payload);
         return;
       }
 
@@ -570,7 +573,7 @@ const Results = ({ seasonData, onDirtyChange }: ResultsProps) => {
         persistedResult.session_type !== payload.session_type;
 
       if (hasChanged) {
-        updates.push({ id: row.resultId, payload });
+        rowsToUpsert.push({ ...payload, id: row.resultId });
       }
     });
 
@@ -582,14 +585,14 @@ const Results = ({ seasonData, onDirtyChange }: ResultsProps) => {
       }
 
       if (!row.resultId) {
-        creates.push(payload);
+        rowsToUpsert.push(payload);
         return;
       }
 
       const persistedResult = persistedById.get(row.resultId);
 
       if (!persistedResult) {
-        creates.push(payload);
+        rowsToUpsert.push(payload);
         return;
       }
 
@@ -605,21 +608,54 @@ const Results = ({ seasonData, onDirtyChange }: ResultsProps) => {
         persistedResult.session_type !== payload.session_type;
 
       if (hasChanged) {
-        updates.push({ id: row.resultId, payload });
+        rowsToUpsert.push({ ...payload, id: row.resultId });
       }
     });
 
     try {
       setIsSaving(true);
 
-      await withMinDelay(
-        Promise.all([
-          ...idsToDelete.map((id) => deleteResult(id).unwrap()),
-          ...creates.map((payload) => createResult(payload).unwrap()),
-          ...updates.map((update) => updateResult(update).unwrap()),
-        ]),
-        1000,
+      let savedRows: ResultsTable[] = [];
+
+      // Only attempt to save if there are rows to upsert or IDs to delete
+      if (idsToDelete.length > 0 || rowsToUpsert.length > 0) {
+        const saveResponse = await withMinDelay(
+          saveSessionResults({
+            sessionId: effectiveSessionId,
+            rows: rowsToUpsert,
+            idsToDelete,
+          }).unwrap(),
+          1000,
+        );
+        savedRows = saveResponse.upserted;
+      }
+
+      // Update the form with the saved result IDs
+      const savedFormValues = getValues();
+      const getSavedResultId = (driverId: string, fastestLap: boolean, fallbackId?: string) =>
+        savedRows.find(
+          (result) => result.driver_id === driverId && result.fastest_lap === fastestLap,
+        )?.id ??
+        persisted.find(
+          (result) => result.driver_id === driverId && result.fastest_lap === fastestLap,
+        )?.id ??
+        fallbackId;
+
+      // Reset the form with the updated result IDs for both regular and fastest lap results
+      reset(
+        {
+          results: savedFormValues.results.map((row) => ({
+            ...row,
+            resultId: getSavedResultId(row.driverId, false, row.resultId),
+          })),
+          fastestLap: savedFormValues.fastestLap.map((row) => ({
+            ...row,
+            resultId: getSavedResultId(row.driverId, true, row.resultId),
+          })),
+        },
+        { keepDirty: false, keepTouched: true },
       );
+      loadedSessionKey.current = "";
 
       showToast({
         usage: "success",

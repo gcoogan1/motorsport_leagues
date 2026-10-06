@@ -52,6 +52,20 @@ export type CreateResultsResponse = {
   data: ResultsTable;
 } | SupabaseError;
 
+export type SaveSessionResultsPayload = {
+  sessionId: string;
+  rows: Array<CreateResultsPayload & { id?: string }>;
+  idsToDelete: string[];
+};
+
+export type SaveSessionResultsResponse = {
+  success: true;
+  data: {
+    upserted: ResultsTable[];
+    deleted: ResultsTable[];
+  };
+} | SupabaseError;
+
 // -- UPDATE -- //
 
 export type UpdateResultsPayload = Partial<Omit<ResultsTable, "id" | "created_at">>;

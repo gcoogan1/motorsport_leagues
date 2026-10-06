@@ -7,6 +7,9 @@ import type {
   GetResultResponse,
   GetResultsResponse,
   NormalizedResultsTable,
+  SaveSessionResultsPayload,
+  SaveSessionResultsResponse,
+  ResultsTable,
   UpdateResultsPayload,
   UpdateResultsResponse,
 } from "@/types/results.types";
@@ -291,6 +294,48 @@ export const deleteResult = async (
   }
 
   return { success: true };
+};
+
+export const saveSessionResults = async (
+  payload: SaveSessionResultsPayload,
+): Promise<SaveSessionResultsResponse> => {
+  let upserted: ResultsTable[] = [];
+  let deleted: ResultsTable[] = [];
+
+  if (payload.rows.length > 0) {
+    const { data, error } = await supabase
+      .from("results")
+      .upsert(payload.rows, { onConflict: "id", defaultToNull: false })
+      .select();
+
+    if (error) {
+      return {
+        success: false,
+        error: { message: error.message, code: error.code, status: 500 },
+      };
+    }
+
+    upserted = data;
+  }
+
+  if (payload.idsToDelete.length > 0) {
+    const { data, error } = await supabase
+      .from("results")
+      .delete()
+      .in("id", payload.idsToDelete)
+      .select();
+
+    if (error) {
+      return {
+        success: false,
+        error: { message: error.message, code: error.code, status: 500 },
+      };
+    }
+
+    deleted = data;
+  }
+
+  return { success: true, data: { upserted, deleted } };
 };
 
 
