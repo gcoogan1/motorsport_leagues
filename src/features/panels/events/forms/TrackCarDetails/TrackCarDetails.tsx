@@ -517,6 +517,7 @@ const TrackCarDetails = ({ eventId }: TrackCarDetailsProps) => {
                             )}
                             placeholder="Select car"
                             openMenuOnFocus={false}
+                            wrapOptionLabels
                             hasError={!!errors.cars?.[index]?.model}
                             errorMessage={errors.cars?.[index]?.model?.message}
                             onValueChange={(value) =>

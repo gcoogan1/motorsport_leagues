@@ -157,23 +157,24 @@ export const ErrorText = styled.span`
   gap: ${layout.space.xxxSmall};
 `;
 
-export const OptionContent = styled.div`
+export const OptionContent = styled.div<{ $wrap?: boolean }>`
   display: flex;
   flex-direction: column;
   flex: 1;
   max-width: 100%;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
+  overflow: ${({ $wrap }) => ($wrap ? "visible" : "hidden")};
+  text-overflow: ${({ $wrap }) => ($wrap ? "clip" : "ellipsis")};
+  white-space: ${({ $wrap }) => ($wrap ? "normal" : "nowrap")};
 `;
 
-export const OptionLabel = styled.span`
+export const OptionLabel = styled.span<{ $wrap?: boolean }>`
   ${typography.body.mediumRegular};
   color: ${colors.text.text1};
   max-width: 100%;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
+  overflow: ${({ $wrap }) => ($wrap ? "visible" : "hidden")};
+  overflow-wrap: ${({ $wrap }) => ($wrap ? "anywhere" : "normal")};
+  text-overflow: ${({ $wrap }) => ($wrap ? "clip" : "ellipsis")};
+  white-space: ${({ $wrap }) => ($wrap ? "normal" : "nowrap")};
 `;
 
 export const OptionMeta = styled.span`

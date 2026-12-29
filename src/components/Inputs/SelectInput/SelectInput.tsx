@@ -43,6 +43,7 @@ type SelectInputProps = {
   isSearchable?: boolean;
   blurInputOnSelect?: boolean;
   openMenuOnFocus?: boolean;
+  wrapOptionLabels?: boolean;
   onValueChange?: (value: string) => void;
   style?: React.CSSProperties;
 };
@@ -57,7 +58,10 @@ const DropdownIndicator = (
   );
 };
 
-const Option = (props: OptionProps<SelectInputOption, false>) => {
+const renderOption = (
+  props: OptionProps<SelectInputOption, false>,
+  wrapLabel: boolean,
+) => {
   const { children, innerRef, innerProps, isFocused, isSelected, data } = props;
   return (
     <components.Option {...props}>
@@ -68,8 +72,8 @@ const Option = (props: OptionProps<SelectInputOption, false>) => {
         $isFocused={isFocused} 
         $isSelected={isSelected}
       >
-        <OptionContent>
-          <OptionLabel>{children}</OptionLabel>
+        <OptionContent $wrap={wrapLabel}>
+          <OptionLabel $wrap={wrapLabel}>{children}</OptionLabel>
           {data.secondaryInfo && (
             <OptionMeta>{data.secondaryInfo}</OptionMeta>
           )}
@@ -83,6 +87,12 @@ const Option = (props: OptionProps<SelectInputOption, false>) => {
     </components.Option>
   );
 };
+
+const Option = (props: OptionProps<SelectInputOption, false>) =>
+  renderOption(props, false);
+
+const WrappedOption = (props: OptionProps<SelectInputOption, false>) =>
+  renderOption(props, true);
 
 const SelectInput = ({
   name,
@@ -98,6 +108,7 @@ const SelectInput = ({
   isSearchable = false,
   blurInputOnSelect = false,
   openMenuOnFocus = true,
+  wrapOptionLabels = false,
   onValueChange,
   style,
 }: SelectInputProps) => {
@@ -163,7 +174,7 @@ const SelectInput = ({
               components={{
                 DropdownIndicator,
                 IndicatorSeparator: () => null,
-                Option,
+                Option: wrapOptionLabels ? WrappedOption : Option,
               }}
   
             classNames={{
