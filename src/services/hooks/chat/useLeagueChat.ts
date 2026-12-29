@@ -6,14 +6,14 @@ export type ChatMessage = {
   content: string;
 };
 
-const FUNCTION_NAME = "chat-bot";
+const FUNCTION_NAME = "gt7-chatbot";
 
 export const useLeagueChat = () => {
   const [messages, setMessages] = useState<ChatMessage[]>([
     {
       role: "assistant",
       content:
-        "Ask me about current league results and standings, or tell me you want help planning a GT7 league.",
+        "Hi! I can help you plan a Gran Turismo 7 league, including race formats, track selections, car restrictions, schedules, and points systems. What would you like to work on?",
     },
   ]);
   const [isLoading, setIsLoading] = useState(false);

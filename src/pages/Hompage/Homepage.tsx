@@ -2,6 +2,7 @@
 // import { LogoThemes } from "@/app/design/logoThemes";
 import ArrowForwardIcon from "@/assets/Icon/Arrow_Forward.svg?react";
 import SearchIcon from "@/assets/Icon/Search.svg?react";
+import MessagesIcon from "@assets/Icon/Messages.svg?react";
 import GrandTurismoImage from "@/assets/Homepage/Games/GT7.png";
 import IRacingImage from "@/assets/Homepage/Games/iRacing.png";
 import AssettoCorsaImage from "@/assets/Homepage/Games/Evo.png";
@@ -97,11 +98,13 @@ import {
   ManageListItem,
   ManageListContainer,
   ManageImageContent,
+  AssistantButtonContainer,
 } from "./Homepage.styles";
 import Button from "@/components/Button/Button";
 import { useAuth } from "@/providers/auth/useAuth";
 import SearchForm from "@/features/search/forms/SearchForm";
 import { useModal } from "@/providers/modal/useModal";
+import { usePanel } from "@/providers/panel/usePanel";
 import { navigate } from "@/app/navigation/navigation";
 import LeagueCard from "@/components/Cards/LeagueCard/LeagueCard";
 import { useRef, useState } from "react";
@@ -127,6 +130,7 @@ const Homepage = () => {
   // const LogoIcon = LogoThemes[themeName];
   const { user } = useAuth();
   const { openModal } = useModal();
+  const { openPanel } = usePanel();
   const [activeTab, setActiveTab] = useState<string>("league");
   const profileSectionRef = useRef<HTMLDivElement>(null);
   const squadSectionRef = useRef<HTMLDivElement>(null);
@@ -983,6 +987,17 @@ const Homepage = () => {
           </ContactButtons>
         </ContactContainer>
       </ContactSection>
+      <AssistantButtonContainer>
+        <Button
+          color="base"
+          size="medium"
+          variant="outlined"
+          icon={{ left: <MessagesIcon /> }}
+          onClick={() => openPanel("AI_ASSISTANT")}
+        >
+          AI Assistant
+        </Button>
+      </AssistantButtonContainer>
     </Wrapper>
   );
 };

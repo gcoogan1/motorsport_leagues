@@ -1,0 +1,375 @@
+[
+  {
+    "name": "Blue Moon Bay Speedway",
+    "country": "United States",
+    "layouts": [
+      "Blue Moon Bay Speedway",
+      "Blue Moon Bay Speedway Reverse",
+      "Blue Moon Bay Speedway - Infield A",
+      "Blue Moon Bay Speedway - Infield A Reverse",
+      "Blue Moon Bay Speedway - Infield B",
+      "Blue Moon Bay Speedway - Infield B Reverse"
+    ]
+  },
+  {
+    "name": "Circuit de Sainte-Croix",
+    "country": "France",
+    "layouts": [
+      "Circuit de Sainte-Croix - A",
+      "Circuit de Sainte-Croix - A Reverse",
+      "Circuit de Sainte-Croix - B",
+      "Circuit de Sainte-Croix - B Reverse",
+      "Circuit de Sainte-Croix - C",
+      "Circuit de Sainte-Croix - C Reverse"
+    ]
+  },
+  {
+    "name": "Deep Forest Raceway",
+    "country": "Switzerland",
+    "layouts": [
+      "Deep Forest Raceway",
+      "Deep Forest Raceway Reverse"
+    ]
+  },
+  {
+    "name": "Broad Bean Raceway",
+    "country": "Japan",
+    "layouts": [
+      "Broad Bean Raceway",
+      "Broad Bean Raceway Reverse"
+    ]
+  },
+  {
+    "name": "Autódromo de Interlagos",
+    "country": "Brazil",
+    "layouts": [
+      "Autódromo de Interlagos"
+    ]
+  },
+  {
+    "name": "Dragon Trail",
+    "country": "Croatia",
+    "layouts": [
+      "Dragon Trail - Seaside",
+      "Dragon Trail - Seaside Reverse",
+      "Dragon Trail - Gardens",
+      "Dragon Trail - Gardens Reverse"
+    ]
+  },
+  {
+    "name": "Nürburgring",
+    "country": "Germany",
+    "layouts": [
+      "Nürburgring GP",
+      "Nürburgring Sprint",
+      "Nürburgring Nordschleife",
+      "Nürburgring Nordschleife Tourist",
+      "Nürburgring Endurance",
+      "Nürburgring 24h"
+    ]
+  },
+  {
+    "name": "Alsace",
+    "country": "France",
+    "layouts": [
+      "Alsace - Test Course",
+      "Alsace - Test Course Reverse",
+      "Alsace - Village",
+      "Alsace - Village Reverse"
+    ]
+  },
+  {
+    "name": "Colorado Springs",
+    "country": "United States",
+    "layouts": [
+      "Colorado Springs - Lake",
+      "Colorado Springs - Lake Reverse"
+    ]
+  },
+  {
+    "name": "Lake Louise",
+    "country": "Canada",
+    "layouts": [
+      "Lake Louise Long Track",
+      "Lake Louise Long Track Reverse",
+      "Lake Louise Short Track",
+      "Lake Louise Short Track Reverse",
+      "Lake Louise Tri-Oval",
+      "Lake Louise Tri-Oval Reverse"
+    ]
+  },
+  {
+    "name": "Grand Valley",
+    "country": "United States",
+    "layouts": [
+      "Grand Valley - Highway 1",
+      "Grand Valley - Highway 1 Reverse",
+      "Grand Valley - South",
+      "Grand Valley - South Reverse"
+    ]
+  },
+  {
+    "name": "Autopolis",
+    "country": "Japan",
+    "layouts": [
+      "Autopolis International Racing Course",
+      "Autopolis International Racing Course - Shortcut Course"
+    ]
+  },
+  {
+    "name": "Willow Springs International Raceway",
+    "country": "United States",
+    "layouts": [
+      "Willow Springs International Raceway: Big Willow",
+      "Willow Springs International Raceway: Horse Thief Mile",
+      "Willow Springs International Raceway: Horse Thief Mile Reverse",
+      "Willow Springs International Raceway: Streets of Willow Springs",
+      "Willow Springs International Raceway: Streets of Willow Springs Reverse"
+    ]
+  },
+  {
+    "name": "Eiger Nordwand",
+    "country": "Switzerland",
+    "layouts": [
+      "Eiger Nordwand",
+      "Eiger Nordwand Reverse"
+    ]
+  },
+  {
+    "name": "Trial Mountain Circuit",
+    "country": "United States",
+    "layouts": [
+      "Trial Mountain Circuit",
+      "Trial Mountain Circuit Reverse"
+    ]
+  },
+  {
+    "name": "Autodrome Lago Maggiore",
+    "country": "Italy",
+    "layouts": [
+      "Autodrome Lago Maggiore - Full Course",
+      "Autodrome Lago Maggiore - Full Course Reverse",
+      "Autodrome Lago Maggiore - Centre",
+      "Autodrome Lago Maggiore - Centre Reverse",
+      "Autodrome Lago Maggiore - East",
+      "Autodrome Lago Maggiore - East Reverse",
+      "Autodrome Lago Maggiore - East End",
+      "Autodrome Lago Maggiore - East End Reverse",
+      "Autodrome Lago Maggiore - West",
+      "Autodrome Lago Maggiore - West Reverse",
+      "Autodrome Lago Maggiore - West End",
+      "Autodrome Lago Maggiore - West End Reverse"
+    ]
+  },
+  {
+    "name": "Kyoto Driving Park",
+    "country": "Japan",
+    "layouts": [
+      "Kyoto Driving Park - Miyabi",
+      "Kyoto Driving Park - Yamagiwa",
+      "Kyoto Driving Park - Yamagiwa Reverse",
+      "Kyoto Driving Park - Yamagiwa+Miyabi",
+      "Kyoto Driving Park - Yamagiwa+Miyabi Reverse"
+    ]
+  },
+  {
+    "name": "Fishermans Ranch",
+    "country": "United States",
+    "layouts": [
+      "Fishermans Ranch",
+      "Fishermans Ranch Reverse"
+    ]
+  },
+  {
+    "name": "Sardegna - Road Track",
+    "country": "Italy",
+    "layouts": [
+      "Sardegna - Road Track - A",
+      "Sardegna - Road Track - A Reverse",
+      "Sardegna - Road Track - B",
+      "Sardegna - Road Track - B Reverse",
+      "Sardegna - Road Track - C",
+      "Sardegna - Road Track - C Reverse"
+    ]
+  },
+  {
+    "name": "Circuit de Barcelona-Catalunya",
+    "country": "Spain",
+    "layouts": [
+      "Circuit de Barcelona-Catalunya GP Layout",
+      "Circuit de Barcelona-Catalunya GP Layout No Chicane",
+      "Circuit de Barcelona-Catalunya National Layout",
+      "Circuit de Barcelona-Catalunya Rallycross Layout"
+    ]
+  },
+  {
+    "name": "Circuit de Spa-Francorchamps",
+    "country": "Belgium",
+    "layouts": [
+      "Circuit de Spa-Francorchamps",
+      "Spa 24h Layout"
+    ]
+  },
+  {
+    "name": "Brands Hatch",
+    "country": "United Kingdom",
+    "layouts": [
+      "Brands Hatch Grand Prix Circuit",
+      "Brands Hatch Indy Circuit"
+    ]
+  },
+  {
+    "name": "Suzuka Circuit",
+    "country": "Japan",
+    "layouts": [
+      "Suzuka Circuit",
+      "Suzuka Circuit East Course"
+    ]
+  },
+  {
+    "name": "Sportsland SUGO",
+    "country": "Japan",
+    "layouts": [
+      "SUGO International Racing Course"
+    ]
+  },
+  {
+    "name": "Watkins Glen International",
+    "country": "United States",
+    "layouts": [
+      "Watkins Glen Long Course",
+      "Watkins Glen Short Course"
+    ]
+  },
+  {
+    "name": "Tokyo Expressway",
+    "country": "Japan",
+    "layouts": [
+      "Tokyo Expressway - Central Clockwise",
+      "Tokyo Expressway - Central Counterclockwise",
+      "Tokyo Expressway - East Clockwise",
+      "Tokyo Expressway - East Counterclockwise",
+      "Tokyo Expressway - South Clockwise",
+      "Tokyo Expressway - South Counterclockwise"
+    ]
+  },
+  {
+    "name": "High Speed Ring",
+    "country": "Japan",
+    "layouts": [
+      "High Speed Ring",
+      "High Speed Ring Reverse"
+    ]
+  },
+  {
+    "name": "WeatherTech Raceway Laguna Seca",
+    "country": "United States",
+    "layouts": [
+      "WeatherTech Raceway Laguna Seca"
+    ]
+  },
+  {
+    "name": "Northern Isle Speedway",
+    "country": "United States",
+    "layouts": [
+      "Northern Isle Speedway"
+    ]
+  },
+  {
+    "name": "Sardegna - Windmills",
+    "country": "Italy",
+    "layouts": [
+      "Sardegna - Windmills",
+      "Sardegna - Windmills Reverse"
+    ]
+  },
+  {
+    "name": "Fuji International Speedway",
+    "country": "Japan",
+    "layouts": [
+      "Fuji International Speedway",
+      "Fuji International Speedway (Short)"
+    ]
+  },
+  {
+    "name": "Goodwood",
+    "country": "United Kingdom",
+    "layouts": [
+      "Goodwood Motor Circuit"
+    ]
+  },
+  {
+    "name": "24 Heures du Mans Racing Circuit",
+    "country": "France",
+    "layouts": [
+      "24 Heures du Mans Racing Circuit",
+      "24 Heures du Mans Racing Circuit No Chicane"
+    ]
+  },
+  {
+    "name": "Daytona International Speedway",
+    "country": "United States",
+    "layouts": [
+      "Daytona Road Course",
+      "Daytona Tri-Oval"
+    ]
+  },
+  {
+    "name": "Red Bull Ring",
+    "country": "Austria",
+    "layouts": [
+      "Red Bull Ring",
+      "Red Bull Ring Short Track"
+    ]
+  },
+  {
+    "name": "Yas Marina Circuit",
+    "country": "UAE",
+    "layouts": [
+      "Yas Marina Circuit"
+    ]
+  },
+  {
+    "name": "Michelin Raceway Road Atlanta",
+    "country": "United States",
+    "layouts": [
+      "Michelin Raceway Road Atlanta"
+    ]
+  },
+  {
+    "name": "Circuit Gilles-Villeneuve",
+    "country": "Canada",
+    "layouts": [
+      "Circuit Gilles-Villeneuve"
+    ]
+  },
+  {
+    "name": "Mount Panorama Circuit",
+    "country": "Australia",
+    "layouts": [
+      "Mount Panorama Motor Racing Circuit"
+    ]
+  },
+  {
+    "name": "Tsukuba Circuit",
+    "country": "Japan",
+    "layouts": [
+      "Tsukuba Circuit"
+    ]
+  },
+  {
+    "name": "Special Stage Route X",
+    "country": "United States",
+    "layouts": [
+      "Special Stage Route X"
+    ]
+  },
+  {
+    "name": "Autodromo Nazionale Monza",
+    "country": "Italy",
+    "layouts": [
+      "Autodromo Nazionale Monza",
+      "Autodromo Nazionale Monza No Chicane"
+    ]
+  }
+]

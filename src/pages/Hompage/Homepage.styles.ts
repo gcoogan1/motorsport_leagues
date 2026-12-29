@@ -52,6 +52,15 @@ export const Wrapper = styled.div`
   flex: 1;
 `;
 
+export const AssistantButtonContainer = styled.div`
+  position: fixed;
+  right: calc(${layout.space.medium} + env(safe-area-inset-right, 0px));
+  bottom: calc(${layout.space.medium} + env(safe-area-inset-bottom, 0px));
+  z-index: 100;
+  background: ${colors.base.base2};
+  border-radius: ${borders.radius.medium};
+`;
+
 export const Hero = styled.div`
   display: flex;
   padding: 0 ${layout.space.medium};

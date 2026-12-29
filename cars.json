@@ -1,0 +1,2902 @@
+[
+  {
+    "name": "Nissan Skyline GTS-R (R31) '87",
+    "category": "Gr.N",
+    "manufacturer": "Nissan"
+  },
+  {
+    "name": "DMC DeLorean S2 '04",
+    "category": "Gr.N",
+    "manufacturer": "DMC"
+  },
+  {
+    "name": "Nissan Sileighty '98",
+    "category": "Gr.N",
+    "manufacturer": "Nissan"
+  },
+  {
+    "name": "Ford GT LM Race Car Spec II",
+    "category": "Gr.3",
+    "manufacturer": "Ford"
+  },
+  {
+    "name": "Toyota Sports 800 '65",
+    "category": "Gr.N",
+    "manufacturer": "Toyota"
+  },
+  {
+    "name": "Peugeot 205 Turbo 16 Evolution 2 '86",
+    "category": "Gr.B",
+    "manufacturer": "Peugeot"
+  },
+  {
+    "name": "Jaguar XJR-9 '88",
+    "category": "Gr.1",
+    "manufacturer": "Jaguar"
+  },
+  {
+    "name": "Chaparral 2J '70",
+    "category": "Gr.X",
+    "manufacturer": "Chaparral"
+  },
+  {
+    "name": "Toyota GT-One (TS020) '99",
+    "category": "Gr.2",
+    "manufacturer": "Toyota"
+  },
+  {
+    "name": "Honda S800 '66",
+    "category": "Gr.N",
+    "manufacturer": "Honda"
+  },
+  {
+    "name": "Audi R8 4.2 FSI R tronic '07",
+    "category": "Gr.N",
+    "manufacturer": "Audi"
+  },
+  {
+    "name": "Honda Beat '91",
+    "category": "Gr.N",
+    "manufacturer": "Honda"
+  },
+  {
+    "name": "MINI Cooper S '05",
+    "category": "Gr.N",
+    "manufacturer": "MINI"
+  },
+  {
+    "name": "Dodge Viper GTS '02",
+    "category": "Gr.N",
+    "manufacturer": "Dodge"
+  },
+  {
+    "name": "Ferrari F430 '06",
+    "category": "Gr.N",
+    "manufacturer": "Ferrari"
+  },
+  {
+    "name": "Nissan Fairlady Z Version S (Z33) '07",
+    "category": "Gr.N",
+    "manufacturer": "Nissan"
+  },
+  {
+    "name": "Suzuki Swift Sport '07",
+    "category": "Gr.N",
+    "manufacturer": "Suzuki"
+  },
+  {
+    "name": "BMW M3 Coupé '07",
+    "category": "Gr.N",
+    "manufacturer": "BMW"
+  },
+  {
+    "name": "Honda NSX GT500 '00",
+    "category": "Gr.3",
+    "manufacturer": "Honda"
+  },
+  {
+    "name": "Dodge Viper SRT10 Coupe '06",
+    "category": "Gr.N",
+    "manufacturer": "Dodge"
+  },
+  {
+    "name": "Ferrari F40 '92",
+    "category": "Gr.N",
+    "manufacturer": "Ferrari"
+  },
+  {
+    "name": "Ferrari 512 BB '76",
+    "category": "Gr.N",
+    "manufacturer": "Ferrari"
+  },
+  {
+    "name": "Ford GT LM Spec II Test Car",
+    "category": "Gr.3",
+    "manufacturer": "Ford"
+  },
+  {
+    "name": "Ford GT '06",
+    "category": "Gr.N",
+    "manufacturer": "Ford"
+  },
+  {
+    "name": "Mine's BNR34 GT-R N1 base",
+    "category": "Gr.N",
+    "manufacturer": "Polestar"
+  },
+  {
+    "name": "RE Amemiya FD3S RX-7",
+    "category": "Gr.N",
+    "manufacturer": "RE Amemiya"
+  },
+  {
+    "name": "Amuse S2000 GT1 Turbo",
+    "category": "Gr.N",
+    "manufacturer": "Amuse"
+  },
+  {
+    "name": "Nissan Silvia spec-R Aero (S15) '02",
+    "category": "Gr.N",
+    "manufacturer": "Nissan"
+  },
+  {
+    "name": "Daihatsu Copen Active Top '02",
+    "category": "Gr.N",
+    "manufacturer": "Daihatsu"
+  },
+  {
+    "name": "Nissan Fairlady Z (Z34) '08",
+    "category": "Gr.N",
+    "manufacturer": "Nissan"
+  },
+  {
+    "name": "Nissan Silvia K's Dia Selection (S13) '90",
+    "category": "Gr.N",
+    "manufacturer": "Nissan"
+  },
+  {
+    "name": "Nissan GT-R GT500 '08",
+    "category": "Gr.2",
+    "manufacturer": "Nissan"
+  },
+  {
+    "name": "Toyota Supra GT500 '97",
+    "category": "Gr.3",
+    "manufacturer": "Toyota"
+  },
+  {
+    "name": "Enzo Ferrari '02",
+    "category": "Gr.N",
+    "manufacturer": "Ferrari"
+  },
+  {
+    "name": "Chevrolet Corvette ZR1 (C6) '09",
+    "category": "Gr.N",
+    "manufacturer": "Chevrolet"
+  },
+  {
+    "name": "Lamborghini Countach 25th Anniversary '88",
+    "category": "Gr.N",
+    "manufacturer": "Lamborghini"
+  },
+  {
+    "name": "Lamborghini Countach LP400 '74",
+    "category": "Gr.N",
+    "manufacturer": "Lamborghini"
+  },
+  {
+    "name": "Ferrari 458 Italia '09",
+    "category": "Gr.N",
+    "manufacturer": "Ferrari"
+  },
+  {
+    "name": "Lamborghini Gallardo LP 560-4 '08",
+    "category": "Gr.N",
+    "manufacturer": "Lamborghini"
+  },
+  {
+    "name": "Mercedes-Benz SLS AMG '10",
+    "category": "Gr.N",
+    "manufacturer": "AMG"
+  },
+  {
+    "name": "Mitsubishi Lancer Evolution VI GSR T.M. EDITION Special Color Package '99",
+    "category": "Gr.N",
+    "manufacturer": "Mitsubishi"
+  },
+  {
+    "name": "Honda NSX GT500 '08",
+    "category": "Gr.2",
+    "manufacturer": "Honda"
+  },
+  {
+    "name": "Lexus SC430 GT500 '08",
+    "category": "Gr.2",
+    "manufacturer": "Lexus"
+  },
+  {
+    "name": "FIAT 500 F '68",
+    "category": "Gr.N",
+    "manufacturer": "Fiat"
+  },
+  {
+    "name": "FIAT 500 1.2 8V Lounge SS '08",
+    "category": "Gr.N",
+    "manufacturer": "Fiat"
+  },
+  {
+    "name": "Mercedes-Benz SLR McLaren '09",
+    "category": "Gr.N",
+    "manufacturer": "Mercedes-Benz"
+  },
+  {
+    "name": "Pagani Zonda R '09",
+    "category": "Gr.X",
+    "manufacturer": "Pagani"
+  },
+  {
+    "name": "Toyota Prius G '09",
+    "category": "Gr.N",
+    "manufacturer": "Toyota"
+  },
+  {
+    "name": "Maserati GranTurismo S '08",
+    "category": "Gr.N",
+    "manufacturer": "Maserati"
+  },
+  {
+    "name": "McLaren F1 '94",
+    "category": "Gr.N",
+    "manufacturer": "McLaren"
+  },
+  {
+    "name": "Audi TTS Coupé '09",
+    "category": "Gr.N",
+    "manufacturer": "Audi"
+  },
+  {
+    "name": "Chevrolet Corvette Stingray Convertible (C3) '69",
+    "category": "Gr.N",
+    "manufacturer": "Chevrolet"
+  },
+  {
+    "name": "Dodge Challenger R/T '70",
+    "category": "Gr.N",
+    "manufacturer": "Dodge"
+  },
+  {
+    "name": "Ferrari 430 Scuderia '07",
+    "category": "Gr.N",
+    "manufacturer": "Ferrari"
+  },
+  {
+    "name": "Lamborghini Murciélago LP 640 '09",
+    "category": "Gr.N",
+    "manufacturer": "Lamborghini"
+  },
+  {
+    "name": "Amuse NISMO 380RS Super Leggera",
+    "category": "Gr.N",
+    "manufacturer": "Amuse"
+  },
+  {
+    "name": "Ferrari 330 P4 '67",
+    "category": "Gr.X",
+    "manufacturer": "Ferrari"
+  },
+  {
+    "name": "Jaguar XJ13 '66",
+    "category": "Gr.X",
+    "manufacturer": "Jaguar"
+  },
+  {
+    "name": "Lexus LFA '10",
+    "category": "Gr.N",
+    "manufacturer": "Lexus"
+  },
+  {
+    "name": "Renault Sport Mégane Trophy '11",
+    "category": "Gr.4",
+    "manufacturer": "Renault"
+  },
+  {
+    "name": "Ford Mark IV Race Car '67",
+    "category": "Gr.X",
+    "manufacturer": "Ford"
+  },
+  {
+    "name": "Alfa Romeo 8C Competizione '08",
+    "category": "Gr.N",
+    "manufacturer": "Alfa Romeo"
+  },
+  {
+    "name": "GT by Citroën Road Car",
+    "category": "Gr.N",
+    "manufacturer": "Citroen"
+  },
+  {
+    "name": "Lamborghini Miura P400 Bertone Prototype '67",
+    "category": "Gr.N",
+    "manufacturer": "Lamborghini"
+  },
+  {
+    "name": "Alfa Romeo GIULIA TZ2 carrozzata da ZAGATO '65",
+    "category": "Gr.X",
+    "manufacturer": "Alfa Romeo"
+  },
+  {
+    "name": "Peugeot 908 HDi FAP '10",
+    "category": "Gr.1",
+    "manufacturer": "Peugeot"
+  },
+  {
+    "name": "Volkswagen Sambabus Typ 2 (T1) '62",
+    "category": "Gr.N",
+    "manufacturer": "Volkswagen"
+  },
+  {
+    "name": "Honda Civic Type R (EK) Touring Car",
+    "category": "Gr.N",
+    "manufacturer": "Honda"
+  },
+  {
+    "name": "McLaren MP4-12C '10",
+    "category": "Gr.N",
+    "manufacturer": "McLaren"
+  },
+  {
+    "name": "Ford Mustang Mach 1 '71",
+    "category": "Gr.N",
+    "manufacturer": "Ford"
+  },
+  {
+    "name": "Renault R5 Turbo '80",
+    "category": "Gr.N",
+    "manufacturer": "Renault"
+  },
+  {
+    "name": "Mazda Roadster Touring Car",
+    "category": "Gr.N",
+    "manufacturer": "Mazda"
+  },
+  {
+    "name": "Lamborghini Aventador LP 700-4 '11",
+    "category": "Gr.N",
+    "manufacturer": "Lamborghini"
+  },
+  {
+    "name": "Volkswagen Scirocco R '10",
+    "category": "Gr.N",
+    "manufacturer": "Volkswagen"
+  },
+  {
+    "name": "Volkswagen 1200 '66",
+    "category": "Gr.N",
+    "manufacturer": "Volkswagen"
+  },
+  {
+    "name": "Alpine A110 1600S '72",
+    "category": "Gr.N",
+    "manufacturer": "Alpine"
+  },
+  {
+    "name": "Mercedes-Benz SLS AMG GT3 '11",
+    "category": "Gr.3",
+    "manufacturer": "AMG"
+  },
+  {
+    "name": "TVR Tuscan Speed 6 '00",
+    "category": "Gr.N",
+    "manufacturer": "TVR"
+  },
+  {
+    "name": "BMW Z8 '01",
+    "category": "Gr.N",
+    "manufacturer": "BMW"
+  },
+  {
+    "name": "Ferrari Dino 246 GT '71",
+    "category": "Gr.N",
+    "manufacturer": "Ferrari"
+  },
+  {
+    "name": "Tesla Model S Signature Performance '12",
+    "category": "Gr.X",
+    "manufacturer": "Tesla"
+  },
+  {
+    "name": "Aston Martin One-77 '11",
+    "category": "Gr.N",
+    "manufacturer": "Aston Martin"
+  },
+  {
+    "name": "Plymouth XNR Ghia Roadster '60",
+    "category": "Gr.N",
+    "manufacturer": "Plymouth"
+  },
+  {
+    "name": "BMW Z4 GT3 '11",
+    "category": "Gr.3",
+    "manufacturer": "BMW"
+  },
+  {
+    "name": "BMW M3 GT '11",
+    "category": "Gr.3",
+    "manufacturer": "BMW"
+  },
+  {
+    "name": "Nissan GT-R NISMO GT3 '13",
+    "category": "Gr.3",
+    "manufacturer": "Nissan"
+  },
+  {
+    "name": "KTM X-BOW R '12",
+    "category": "Gr.N",
+    "manufacturer": "KTM"
+  },
+  {
+    "name": "Chevrolet Corvette C7 Stingray '14",
+    "category": "Gr.N",
+    "manufacturer": "Chevrolet"
+  },
+  {
+    "name": "Shelby G.T.350 '65",
+    "category": "Gr.N",
+    "manufacturer": "Shelby"
+  },
+  {
+    "name": "Shelby Cobra Daytona Coupe '64",
+    "category": "Gr.X",
+    "manufacturer": "Shelby"
+  },
+  {
+    "name": "Audi Sport quattro S1 Pikes Peak '87",
+    "category": "Gr.B",
+    "manufacturer": "Audi"
+  },
+  {
+    "name": "Ferrari 250 GT Berlinetta passo corto '61",
+    "category": "Gr.N",
+    "manufacturer": "Ferrari"
+  },
+  {
+    "name": "Abarth 1500 Biposto Bertone B.A.T 1 '52",
+    "category": "Gr.N",
+    "manufacturer": "Abarth"
+  },
+  {
+    "name": "Alfa Romeo MiTo 1.4 T Sport '09",
+    "category": "Gr.N",
+    "manufacturer": "Alfa Romeo"
+  },
+  {
+    "name": "Ford GT40 Mark I '66",
+    "category": "Gr.N",
+    "manufacturer": "Ford"
+  },
+  {
+    "name": "Dodge Viper GTS '13",
+    "category": "Gr.N",
+    "manufacturer": "Dodge"
+  },
+  {
+    "name": "Audi R18 TDI '11",
+    "category": "Gr.1",
+    "manufacturer": "Audi"
+  },
+  {
+    "name": "Abarth 500 '09",
+    "category": "Gr.N",
+    "manufacturer": "Abarth"
+  },
+  {
+    "name": "Mazda RX500 '70",
+    "category": "Gr.N",
+    "manufacturer": "Mazda"
+  },
+  {
+    "name": "McLaren F1 GTR - BMW '95",
+    "category": "Gr.3",
+    "manufacturer": "McLaren"
+  },
+  {
+    "name": "Pontiac Firebird Trans Am '78",
+    "category": "Gr.N",
+    "manufacturer": "Pontiac"
+  },
+  {
+    "name": "Renault R8 Gordini '66",
+    "category": "Gr.X",
+    "manufacturer": "Renault"
+  },
+  {
+    "name": "Renault Sport Mégane R.S. Trophy '11",
+    "category": "Gr.N",
+    "manufacturer": "Renault"
+  },
+  {
+    "name": "Lamborghini Diablo GT '00",
+    "category": "Gr.N",
+    "manufacturer": "Lamborghini"
+  },
+  {
+    "name": "Mazda Eunos Roadster (NA Special Package) '89",
+    "category": "Gr.N",
+    "manufacturer": "Mazda"
+  },
+  {
+    "name": "Ferrari 250 GTO '62",
+    "category": "Gr.X",
+    "manufacturer": "Ferrari"
+  },
+  {
+    "name": "Ferrari 500 Mondial Pinin Farina Coupe '54",
+    "category": "Gr.N",
+    "manufacturer": "Ferrari"
+  },
+  {
+    "name": "Ferrari GTO '84",
+    "category": "Gr.N",
+    "manufacturer": "Ferrari"
+  },
+  {
+    "name": "Ferrari 365 GTB4 '71",
+    "category": "Gr.N",
+    "manufacturer": "Ferrari"
+  },
+  {
+    "name": "Toyota Aqua S '11",
+    "category": "Gr.N",
+    "manufacturer": "Toyota"
+  },
+  {
+    "name": "Honda Integra Type R (DC2) '98",
+    "category": "Gr.N",
+    "manufacturer": "Honda"
+  },
+  {
+    "name": "Honda Civic Type R (EK) '98",
+    "category": "Gr.N",
+    "manufacturer": "Honda"
+  },
+  {
+    "name": "Bugatti Veyron 16.4 '13",
+    "category": "Gr.N",
+    "manufacturer": "Bugatti"
+  },
+  {
+    "name": "Mazda RX-7 Spirit R Type A (FD) '02",
+    "category": "Gr.N",
+    "manufacturer": "Mazda"
+  },
+  {
+    "name": "Pagani Huayra '13",
+    "category": "Gr.N",
+    "manufacturer": "Pagani"
+  },
+  {
+    "name": "Hyundai Genesis Coupe 3.8 Track '13",
+    "category": "Gr.N",
+    "manufacturer": "Hyundai"
+  },
+  {
+    "name": "Mercedes-Benz AMG Vision Gran Turismo",
+    "category": "Gr.X",
+    "manufacturer": "AMG"
+  },
+  {
+    "name": "Chevrolet Corvette Stingray Racer Concept '59",
+    "category": "Gr.X",
+    "manufacturer": "Chevrolet"
+  },
+  {
+    "name": "Gran Turismo Racing Kart 125 Shifter",
+    "category": "Gr.X",
+    "manufacturer": "Gran Turismo"
+  },
+  {
+    "name": "Toyota MR2 GT-S '97",
+    "category": "Gr.N",
+    "manufacturer": "Toyota"
+  },
+  {
+    "name": "BMW M4 Coupé '14",
+    "category": "Gr.N",
+    "manufacturer": "BMW"
+  },
+  {
+    "name": "Mercedes-Benz AMG Vision Gran Turismo Racing Series",
+    "category": "Gr.X",
+    "manufacturer": "AMG"
+  },
+  {
+    "name": "Gran Turismo Red Bull X2014 Standard",
+    "category": "Gr.X",
+    "manufacturer": "Gran Turismo"
+  },
+  {
+    "name": "Gran Turismo Red Bull X2014 Junior",
+    "category": "Gr.X",
+    "manufacturer": "Gran Turismo"
+  },
+  {
+    "name": "Toyota FT-1",
+    "category": "Gr.X",
+    "manufacturer": "Toyota"
+  },
+  {
+    "name": "BMW Vision Gran Turismo",
+    "category": "Gr.X",
+    "manufacturer": "BMW"
+  },
+  {
+    "name": "Mitsubishi Concept XR-PHEV EVOLUTION Vision Gran Turismo",
+    "category": "Gr.X",
+    "manufacturer": "Mitsubishi"
+  },
+  {
+    "name": "Volkswagen GTI Roadster Vision Gran Turismo",
+    "category": "Gr.X",
+    "manufacturer": "Volkswagen"
+  },
+  {
+    "name": "SUBARU VIZIV GT Vision Gran Turismo",
+    "category": "Gr.X",
+    "manufacturer": "Subaru"
+  },
+  {
+    "name": "Nissan Skyline GT-R V･spec II Nür (R34) '02",
+    "category": "Gr.N",
+    "manufacturer": "Nissan"
+  },
+  {
+    "name": "Toyota TS030 Hybrid '12",
+    "category": "Gr.1",
+    "manufacturer": "Toyota"
+  },
+  {
+    "name": "Aston Martin DP-100 Vision Gran Turismo",
+    "category": "Gr.X",
+    "manufacturer": "Aston Martin"
+  },
+  {
+    "name": "Toyota FT-1 Vision Gran Turismo",
+    "category": "Gr.X",
+    "manufacturer": "Toyota"
+  },
+  {
+    "name": "Chevrolet Chaparral 2X Vision Gran Turismo",
+    "category": "Gr.X",
+    "manufacturer": "Chaparral"
+  },
+  {
+    "name": "Dodge SRT Tomahawk X Vision Gran Turismo",
+    "category": "Gr.X",
+    "manufacturer": "Dodge"
+  },
+  {
+    "name": "MINI Clubman Vision Gran Turismo",
+    "category": "Gr.X",
+    "manufacturer": "MINI"
+  },
+  {
+    "name": "Mitsubishi Lancer Evolution V GSR '98",
+    "category": "Gr.N",
+    "manufacturer": "Mitsubishi"
+  },
+  {
+    "name": "Dodge SRT Tomahawk GTS-R Vision Gran Turismo",
+    "category": "Gr.X",
+    "manufacturer": "Dodge"
+  },
+  {
+    "name": "Dodge SRT Tomahawk S Vision Gran Turismo",
+    "category": "Gr.X",
+    "manufacturer": "Dodge"
+  },
+  {
+    "name": "Alpine Vision Gran Turismo",
+    "category": "Gr.X",
+    "manufacturer": "Alpine"
+  },
+  {
+    "name": "PEUGEOT Vision Gran Turismo",
+    "category": "Gr.X",
+    "manufacturer": "Peugeot"
+  },
+  {
+    "name": "Alpine Vision Gran Turismo Race Mode",
+    "category": "Gr.X",
+    "manufacturer": "Alpine"
+  },
+  {
+    "name": "INFINITI CONCEPT Vision Gran Turismo",
+    "category": "Gr.X",
+    "manufacturer": "Infiniti"
+  },
+  {
+    "name": "Mazda LM55 Vision Gran Turismo",
+    "category": "Gr.X",
+    "manufacturer": "Mazda"
+  },
+  {
+    "name": "Italdesign EXENEO Vision Gran Turismo Street Mode",
+    "category": "Gr.X",
+    "manufacturer": "Italdesign"
+  },
+  {
+    "name": "Italdesign EXENEO Vision Gran Turismo Off-road Mode",
+    "category": "Gr.X",
+    "manufacturer": "Italdesign"
+  },
+  {
+    "name": "Honda Sports Vision Gran Turismo",
+    "category": "Gr.X",
+    "manufacturer": "Honda"
+  },
+  {
+    "name": "IsoRivolta Zagato Vision Gran Turismo",
+    "category": "Gr.X",
+    "manufacturer": "Zagato"
+  },
+  {
+    "name": "LEXUS LF-LC GT \"Vision Gran Turismo\"",
+    "category": "Gr.X",
+    "manufacturer": "Lexus"
+  },
+  {
+    "name": "Volkswagen GTI Supersport Vision Gran Turismo",
+    "category": "Gr.X",
+    "manufacturer": "Volkswagen"
+  },
+  {
+    "name": "Nissan GT-R LM NISMO '15",
+    "category": "Gr.1",
+    "manufacturer": "Nissan"
+  },
+  {
+    "name": "Aston Martin V12 Vantage GT3 '12",
+    "category": "Gr.3",
+    "manufacturer": "Aston Martin"
+  },
+  {
+    "name": "Bugatti Vision Gran Turismo",
+    "category": "Gr.X",
+    "manufacturer": "Bugatti"
+  },
+  {
+    "name": "HYUNDAI N 2025 Vision Gran Turismo",
+    "category": "Gr.X",
+    "manufacturer": "Hyundai"
+  },
+  {
+    "name": "Alfa Romeo 4C Launch Edition '14",
+    "category": "Gr.N",
+    "manufacturer": "Alfa Romeo"
+  },
+  {
+    "name": "Ford Mustang GT Premium Fastback '15",
+    "category": "Gr.N",
+    "manufacturer": "Ford"
+  },
+  {
+    "name": "Lexus RC F '14",
+    "category": "Gr.N",
+    "manufacturer": "Lexus"
+  },
+  {
+    "name": "Volkswagen Golf VII GTI '14",
+    "category": "Gr.N",
+    "manufacturer": "Volkswagen"
+  },
+  {
+    "name": "NISSAN CONCEPT 2020 Vision Gran Turismo",
+    "category": "Gr.X",
+    "manufacturer": "Nissan"
+  },
+  {
+    "name": "Audi R8 LMS '15",
+    "category": "Gr.3",
+    "manufacturer": "Audi"
+  },
+  {
+    "name": "TOYOTA S-FR '15",
+    "category": "Gr.N",
+    "manufacturer": "Toyota"
+  },
+  {
+    "name": "Ford Focus ST '15",
+    "category": "Gr.N",
+    "manufacturer": "Ford"
+  },
+  {
+    "name": "Jaguar F-type R Coupé '14",
+    "category": "Gr.N",
+    "manufacturer": "Jaguar"
+  },
+  {
+    "name": "Lamborghini Veneno '14",
+    "category": "Gr.N",
+    "manufacturer": "Lamborghini"
+  },
+  {
+    "name": "Mazda Roadster S (ND) '15",
+    "category": "Gr.N",
+    "manufacturer": "Mazda"
+  },
+  {
+    "name": "Mercedes-AMG GT S '15",
+    "category": "Gr.N",
+    "manufacturer": "AMG"
+  },
+  {
+    "name": "Mitsubishi Lancer Evolution Final Edition '15",
+    "category": "Gr.N",
+    "manufacturer": "Mitsubishi"
+  },
+  {
+    "name": "Dodge Charger SRT Hellcat '15",
+    "category": "Gr.N",
+    "manufacturer": "Dodge"
+  },
+  {
+    "name": "Subaru WRX STI Type S '14",
+    "category": "Gr.N",
+    "manufacturer": "Subaru"
+  },
+  {
+    "name": "TOYOTA 86 GT '15",
+    "category": "Gr.N",
+    "manufacturer": "Toyota"
+  },
+  {
+    "name": "Volkswagen Polo GTI '14",
+    "category": "Gr.N",
+    "manufacturer": "Volkswagen"
+  },
+  {
+    "name": "Honda Project 2&4 powered by RC213V",
+    "category": "Gr.X",
+    "manufacturer": "Honda"
+  },
+  {
+    "name": "Aston Martin Vantage Gr.4",
+    "category": "Gr.4",
+    "manufacturer": "Aston Martin"
+  },
+  {
+    "name": "Ferrari 458 Italia GT3 '13",
+    "category": "Gr.3",
+    "manufacturer": "Ferrari"
+  },
+  {
+    "name": "Ford Mustang Gr.3",
+    "category": "Gr.3",
+    "manufacturer": "Ford"
+  },
+  {
+    "name": "BMW McLaren F1 GTR Race Car '97",
+    "category": "Gr.2",
+    "manufacturer": "BMW"
+  },
+  {
+    "name": "Hyundai Genesis Gr.3",
+    "category": "Gr.3",
+    "manufacturer": "Hyundai"
+  },
+  {
+    "name": "Nissan GT-R Gr.4",
+    "category": "Gr.4",
+    "manufacturer": "Nissan"
+  },
+  {
+    "name": "Ferrari LaFerrari '13",
+    "category": "Gr.N",
+    "manufacturer": "Ferrari"
+  },
+  {
+    "name": "Hyundai Genesis Gr.4",
+    "category": "Gr.4",
+    "manufacturer": "Hyundai"
+  },
+  {
+    "name": "Ford Mustang Gr.4",
+    "category": "Gr.4",
+    "manufacturer": "Ford"
+  },
+  {
+    "name": "Alfa Romeo 4C Gr.4",
+    "category": "Gr.4",
+    "manufacturer": "Alfa Romeo"
+  },
+  {
+    "name": "Nissan GT-R Premium edition '17",
+    "category": "Gr.N",
+    "manufacturer": "Nissan"
+  },
+  {
+    "name": "Audi TTS Coupé '14",
+    "category": "Gr.N",
+    "manufacturer": "Audi"
+  },
+  {
+    "name": "Mercedes-Benz A 45 AMG 4MATIC '13",
+    "category": "Gr.N",
+    "manufacturer": "AMG"
+  },
+  {
+    "name": "Lamborghini Huracán LP 610-4 '15",
+    "category": "Gr.N",
+    "manufacturer": "Lamborghini"
+  },
+  {
+    "name": "DS 3 Racing '11",
+    "category": "Gr.N",
+    "manufacturer": "DS AUTOMOBILES"
+  },
+  {
+    "name": "Mazda Atenza Sedan XD L Package '15",
+    "category": "Gr.N",
+    "manufacturer": "Mazda"
+  },
+  {
+    "name": "McLaren 650S Coupe '14",
+    "category": "Gr.N",
+    "manufacturer": "McLaren"
+  },
+  {
+    "name": "Aston Martin V8 Vantage S '15",
+    "category": "Gr.N",
+    "manufacturer": "Aston Martin"
+  },
+  {
+    "name": "Peugeot RCZ GT Line '15",
+    "category": "Gr.N",
+    "manufacturer": "Peugeot"
+  },
+  {
+    "name": "Lamborghini Huracán GT3 '15",
+    "category": "Gr.3",
+    "manufacturer": "Lamborghini"
+  },
+  {
+    "name": "TOYOTA S-FR Racing Concept '16",
+    "category": "Gr.N",
+    "manufacturer": "Toyota"
+  },
+  {
+    "name": "Bugatti Vision Gran Turismo (Gr.1)",
+    "category": "Gr.1",
+    "manufacturer": "Bugatti"
+  },
+  {
+    "name": "HYUNDAI N 2025 Vision Gran Turismo (Gr.1)",
+    "category": "Gr.1",
+    "manufacturer": "Hyundai"
+  },
+  {
+    "name": "Mazda LM55 Vision Gran Turismo (Gr.1)",
+    "category": "Gr.1",
+    "manufacturer": "Mazda"
+  },
+  {
+    "name": "McLaren 650S GT3 '15",
+    "category": "Gr.3",
+    "manufacturer": "McLaren"
+  },
+  {
+    "name": "Chevrolet Corvette C7 Gr.3",
+    "category": "Gr.3",
+    "manufacturer": "Chevrolet"
+  },
+  {
+    "name": "Jaguar F-type Gr.3",
+    "category": "Gr.3",
+    "manufacturer": "Jaguar"
+  },
+  {
+    "name": "Mitsubishi Lancer Evolution Final Edition Gr.3",
+    "category": "Gr.3",
+    "manufacturer": "Mitsubishi"
+  },
+  {
+    "name": "Subaru WRX Gr.3",
+    "category": "Gr.3",
+    "manufacturer": "Subaru"
+  },
+  {
+    "name": "Toyota FT-1 Vision Gran Turismo (Gr.3)",
+    "category": "Gr.3",
+    "manufacturer": "Toyota"
+  },
+  {
+    "name": "Renault Sport R.S.01 GT3 '16",
+    "category": "Gr.3",
+    "manufacturer": "Renault"
+  },
+  {
+    "name": "GT by Citroën Race Car (Gr.3)",
+    "category": "Gr.3",
+    "manufacturer": "Citroen"
+  },
+  {
+    "name": "Volkswagen GTI Vision Gran Turismo (Gr.3)",
+    "category": "Gr.3",
+    "manufacturer": "Volkswagen"
+  },
+  {
+    "name": "Nissan 180SX Type X '96",
+    "category": "Gr.N",
+    "manufacturer": "Nissan"
+  },
+  {
+    "name": "Honda NSX Type R '92",
+    "category": "Gr.N",
+    "manufacturer": "Honda"
+  },
+  {
+    "name": "Mazda 787B '91",
+    "category": "Gr.1",
+    "manufacturer": "Mazda"
+  },
+  {
+    "name": "Mitsubishi Lancer Evolution IV GSR '96",
+    "category": "Gr.N",
+    "manufacturer": "Mitsubishi"
+  },
+  {
+    "name": "Chevrolet Camaro Z28 '69",
+    "category": "Gr.N",
+    "manufacturer": "Chevrolet"
+  },
+  {
+    "name": "Shelby Cobra 427 '66",
+    "category": "Gr.N",
+    "manufacturer": "Shelby"
+  },
+  {
+    "name": "PEUGEOT Vision Gran Turismo (Gr.3)",
+    "category": "Gr.3",
+    "manufacturer": "Peugeot"
+  },
+  {
+    "name": "Alfa Romeo 4C Gr.3",
+    "category": "Gr.3",
+    "manufacturer": "Alfa Romeo"
+  },
+  {
+    "name": "Alpine Vision Gran Turismo 2017",
+    "category": "Gr.1",
+    "manufacturer": "Alpine"
+  },
+  {
+    "name": "Dodge SRT Tomahawk Vision Gran Turismo (Gr.1)",
+    "category": "Gr.1",
+    "manufacturer": "Dodge"
+  },
+  {
+    "name": "Mercedes-Benz SLS AMG Gr.4",
+    "category": "Gr.4",
+    "manufacturer": "AMG"
+  },
+  {
+    "name": "BMW M4 Safety Car",
+    "category": "Gr.X",
+    "manufacturer": "BMW"
+  },
+  {
+    "name": "Mercedes-AMG GT Safety Car",
+    "category": "Gr.X",
+    "manufacturer": "AMG"
+  },
+  {
+    "name": "Honda Civic Type R (FK2) '15",
+    "category": "Gr.N",
+    "manufacturer": "Honda"
+  },
+  {
+    "name": "Peugeot 208 GTi by Peugeot Sport '14",
+    "category": "Gr.N",
+    "manufacturer": "Peugeot"
+  },
+  {
+    "name": "Renault Sport R.S.01 '16",
+    "category": "Gr.X",
+    "manufacturer": "Renault"
+  },
+  {
+    "name": "Chevrolet Camaro SS '16",
+    "category": "Gr.N",
+    "manufacturer": "Chevrolet"
+  },
+  {
+    "name": "BMW M6 GT3 Endurance Model '16",
+    "category": "Gr.3",
+    "manufacturer": "BMW"
+  },
+  {
+    "name": "Honda NSX '17",
+    "category": "Gr.N",
+    "manufacturer": "Honda"
+  },
+  {
+    "name": "Renault Sport Clio R.S. 220 EDC Trophy '15",
+    "category": "Gr.N",
+    "manufacturer": "Renault"
+  },
+  {
+    "name": "BMW M6 GT3 Sprint Model '16",
+    "category": "Gr.3",
+    "manufacturer": "BMW"
+  },
+  {
+    "name": "Toyota 86 GRMN '16",
+    "category": "Gr.N",
+    "manufacturer": "Toyota"
+  },
+  {
+    "name": "Dodge Viper SRT GT3-R '15",
+    "category": "Gr.3",
+    "manufacturer": "Dodge"
+  },
+  {
+    "name": "Mercedes-AMG GT3 '16",
+    "category": "Gr.3",
+    "manufacturer": "AMG"
+  },
+  {
+    "name": "Nissan GT-R Safety Car",
+    "category": "Gr.X",
+    "manufacturer": "Nissan"
+  },
+  {
+    "name": "Lexus LC500 '17",
+    "category": "Gr.N",
+    "manufacturer": "Lexus"
+  },
+  {
+    "name": "Lexus RC F GT3 prototype '16",
+    "category": "Gr.3",
+    "manufacturer": "Lexus"
+  },
+  {
+    "name": "Ford Mustang Gr.B Rally Car",
+    "category": "Gr.B",
+    "manufacturer": "Ford"
+  },
+  {
+    "name": "Mitsubishi Lancer Evolution Final Edition Gr.B Rally Car",
+    "category": "Gr.B",
+    "manufacturer": "Mitsubishi"
+  },
+  {
+    "name": "Volkswagen Scirocco Gr.4",
+    "category": "Gr.4",
+    "manufacturer": "Volkswagen"
+  },
+  {
+    "name": "Subaru WRX Gr.B Rally Car",
+    "category": "Gr.B",
+    "manufacturer": "Subaru"
+  },
+  {
+    "name": "Hyundai Genesis Gr.B Rally Car",
+    "category": "Gr.B",
+    "manufacturer": "Hyundai"
+  },
+  {
+    "name": "Honda NSX Gr.3",
+    "category": "Gr.3",
+    "manufacturer": "Honda"
+  },
+  {
+    "name": "Mazda Atenza Gr.3",
+    "category": "Gr.3",
+    "manufacturer": "Mazda"
+  },
+  {
+    "name": "Peugeot RCZ Gr.3",
+    "category": "Gr.3",
+    "manufacturer": "Peugeot"
+  },
+  {
+    "name": "Honda NSX Gr.B Rally Car",
+    "category": "Gr.B",
+    "manufacturer": "Honda"
+  },
+  {
+    "name": "Nissan GT-R Gr.B Rally Car",
+    "category": "Gr.B",
+    "manufacturer": "Nissan"
+  },
+  {
+    "name": "Peugeot RCZ Gr.B Rally Car",
+    "category": "Gr.B",
+    "manufacturer": "Peugeot"
+  },
+  {
+    "name": "BMW M4 Gr.4",
+    "category": "Gr.4",
+    "manufacturer": "BMW"
+  },
+  {
+    "name": "Bugatti Veyron Gr.4",
+    "category": "Gr.4",
+    "manufacturer": "Bugatti"
+  },
+  {
+    "name": "Chevrolet Corvette C7 Gr.4",
+    "category": "Gr.4",
+    "manufacturer": "Chevrolet"
+  },
+  {
+    "name": "GT by Citroën Gr.4",
+    "category": "Gr.4",
+    "manufacturer": "Citroen"
+  },
+  {
+    "name": "Dodge Viper Gr.4",
+    "category": "Gr.4",
+    "manufacturer": "Dodge"
+  },
+  {
+    "name": "Honda NSX Gr.4",
+    "category": "Gr.4",
+    "manufacturer": "Honda"
+  },
+  {
+    "name": "Jaguar F-type Gr.4",
+    "category": "Gr.4",
+    "manufacturer": "Jaguar"
+  },
+  {
+    "name": "Lamborghini Huracán Gr.4",
+    "category": "Gr.4",
+    "manufacturer": "Lamborghini"
+  },
+  {
+    "name": "Lexus RC F Gr.4",
+    "category": "Gr.4",
+    "manufacturer": "Lexus"
+  },
+  {
+    "name": "Mazda Atenza Gr.4",
+    "category": "Gr.4",
+    "manufacturer": "Mazda"
+  },
+  {
+    "name": "McLaren 650S Gr.4",
+    "category": "Gr.4",
+    "manufacturer": "McLaren"
+  },
+  {
+    "name": "Mitsubishi Lancer Evolution Final Edition Gr.4",
+    "category": "Gr.4",
+    "manufacturer": "Mitsubishi"
+  },
+  {
+    "name": "Peugeot RCZ Gr.4",
+    "category": "Gr.4",
+    "manufacturer": "Peugeot"
+  },
+  {
+    "name": "Renault Sport Mégane Gr.4",
+    "category": "Gr.4",
+    "manufacturer": "Renault"
+  },
+  {
+    "name": "Subaru WRX Gr.4",
+    "category": "Gr.4",
+    "manufacturer": "Subaru"
+  },
+  {
+    "name": "TOYOTA 86 Gr.4",
+    "category": "Gr.4",
+    "manufacturer": "Toyota"
+  },
+  {
+    "name": "Ferrari 458 Italia Gr.4",
+    "category": "Gr.4",
+    "manufacturer": "Ferrari"
+  },
+  {
+    "name": "Ford Focus Gr.B Rally Car",
+    "category": "Gr.B",
+    "manufacturer": "Ford"
+  },
+  {
+    "name": "TOYOTA 86 Gr.B Rally Car",
+    "category": "Gr.B",
+    "manufacturer": "Toyota"
+  },
+  {
+    "name": "BMW i3 '15",
+    "category": "Gr.X",
+    "manufacturer": "BMW"
+  },
+  {
+    "name": "Ferrari F12berlinetta '12",
+    "category": "Gr.N",
+    "manufacturer": "Ferrari"
+  },
+  {
+    "name": "Porsche 911 GT3 RS (991) '16",
+    "category": "Gr.N",
+    "manufacturer": "Porsche"
+  },
+  {
+    "name": "TOYOTA 86 GT\"Limited\" '16",
+    "category": "Gr.N",
+    "manufacturer": "Toyota"
+  },
+  {
+    "name": "Chevrolet Corvette C7 Gr.3 Road Car",
+    "category": "Gr.N",
+    "manufacturer": "Chevrolet"
+  },
+  {
+    "name": "Subaru WRX STI Isle of Man Time Attack Car '16",
+    "category": "Gr.X",
+    "manufacturer": "Subaru"
+  },
+  {
+    "name": "Audi TT Cup '16",
+    "category": "Gr.4",
+    "manufacturer": "Audi"
+  },
+  {
+    "name": "Alfa Romeo 4C Gr.3 Road Car",
+    "category": "Gr.N",
+    "manufacturer": "Alfa Romeo"
+  },
+  {
+    "name": "Ford Mustang Gr.3 Road Car",
+    "category": "Gr.N",
+    "manufacturer": "Ford"
+  },
+  {
+    "name": "Mitsubishi Lancer Evolution Final Edition Gr.B Road Car",
+    "category": "Gr.N",
+    "manufacturer": "Mitsubishi"
+  },
+  {
+    "name": "Peugeot RCZ Gr.3 Road Car",
+    "category": "Gr.N",
+    "manufacturer": "Peugeot"
+  },
+  {
+    "name": "Subaru WRX Gr.B Road Car",
+    "category": "Gr.N",
+    "manufacturer": "Subaru"
+  },
+  {
+    "name": "Volkswagen Beetle Gr.3",
+    "category": "Gr.3",
+    "manufacturer": "Volkswagen"
+  },
+  {
+    "name": "Mazda Atenza Gr.3 Road Car",
+    "category": "Gr.N",
+    "manufacturer": "Mazda"
+  },
+  {
+    "name": "Aston Martin Vulcan '16",
+    "category": "Gr.N",
+    "manufacturer": "Aston Martin"
+  },
+  {
+    "name": "Porsche Cayman GT4 Clubsport '16",
+    "category": "Gr.4",
+    "manufacturer": "Porsche"
+  },
+  {
+    "name": "Porsche 911 RSR (991) '17",
+    "category": "Gr.3",
+    "manufacturer": "Porsche"
+  },
+  {
+    "name": "Toyota TS050 - Hybrid '16",
+    "category": "Gr.1",
+    "manufacturer": "Toyota"
+  },
+  {
+    "name": "Porsche 919 Hybrid '16",
+    "category": "Gr.1",
+    "manufacturer": "Porsche"
+  },
+  {
+    "name": "Audi Vision Gran Turismo",
+    "category": "Gr.1",
+    "manufacturer": "Audi"
+  },
+  {
+    "name": "McLaren Ultimate Vision Gran Turismo",
+    "category": "Gr.X",
+    "manufacturer": "McLaren"
+  },
+  {
+    "name": "DAIHATSU COPEN RJ Vision Gran Turismo",
+    "category": "Gr.X",
+    "manufacturer": "Daihatsu"
+  },
+  {
+    "name": "Peugeot L500R HYbrid Vision Gran Turismo, 2017",
+    "category": "Gr.X",
+    "manufacturer": "Peugeot"
+  },
+  {
+    "name": "Peugeot L750R HYbrid Vision Gran Turismo, 2017",
+    "category": "Gr.1",
+    "manufacturer": "Peugeot"
+  },
+  {
+    "name": "Audi R18 '16",
+    "category": "Gr.1",
+    "manufacturer": "Audi"
+  },
+  {
+    "name": "McLaren Ultimate Vision Gran Turismo (Gr.1)",
+    "category": "Gr.1",
+    "manufacturer": "McLaren"
+  },
+  {
+    "name": "Ford F-150 SVT Raptor '11",
+    "category": "Gr.N",
+    "manufacturer": "Ford"
+  },
+  {
+    "name": "Alpine A110 Première Édition '17",
+    "category": "Gr.N",
+    "manufacturer": "Alpine"
+  },
+  {
+    "name": "Chris Holstrom Concepts 1967 Chevy Nova",
+    "category": "Gr.N",
+    "manufacturer": "Chris Holstrom Concepts"
+  },
+  {
+    "name": "Subaru BRZ Drift Car '17",
+    "category": "Gr.X",
+    "manufacturer": "Subaru"
+  },
+  {
+    "name": "Renault Sport Clio V6 24V '00",
+    "category": "Gr.N",
+    "manufacturer": "Renault"
+  },
+  {
+    "name": "Lexus RC F GT3 '17",
+    "category": "Gr.3",
+    "manufacturer": "Lexus"
+  },
+  {
+    "name": "De Tomaso Pantera '71",
+    "category": "Gr.N",
+    "manufacturer": "De Tomaso"
+  },
+  {
+    "name": "Gran Turismo F1500T-A",
+    "category": "Gr.X",
+    "manufacturer": "Gran Turismo"
+  },
+  {
+    "name": "Aston Martin DB11 '16",
+    "category": "Gr.N",
+    "manufacturer": "Aston Martin"
+  },
+  {
+    "name": "BMW M3 Sport Evolution '89",
+    "category": "Gr.N",
+    "manufacturer": "BMW"
+  },
+  {
+    "name": "Nissan GT-R NISMO '17",
+    "category": "Gr.N",
+    "manufacturer": "Nissan"
+  },
+  {
+    "name": "Eckert's Rod & Custom Mach Forty",
+    "category": "Gr.N",
+    "manufacturer": "Eckert's Rod & Custom"
+  },
+  {
+    "name": "Honda NSX CONCEPT-GT '16",
+    "category": "Gr.2",
+    "manufacturer": "Honda"
+  },
+  {
+    "name": "Lexus RC F GT500 '16",
+    "category": "Gr.2",
+    "manufacturer": "Lexus"
+  },
+  {
+    "name": "Nissan GT-R NISMO GT500 '16",
+    "category": "Gr.2",
+    "manufacturer": "Nissan"
+  },
+  {
+    "name": "Audi e-tron Vision Gran Turismo",
+    "category": "Gr.X",
+    "manufacturer": "Audi"
+  },
+  {
+    "name": "Toyota GR Supra Racing Concept '18",
+    "category": "Gr.3",
+    "manufacturer": "Toyota"
+  },
+  {
+    "name": "Renault Sport Clio R.S. 220 EDC Trophy '16",
+    "category": "Gr.N",
+    "manufacturer": "Renault"
+  },
+  {
+    "name": "Subaru BRZ S '15",
+    "category": "Gr.N",
+    "manufacturer": "Subaru"
+  },
+  {
+    "name": "Mini-Cooper 'S' '65",
+    "category": "Gr.N",
+    "manufacturer": "MINI"
+  },
+  {
+    "name": "Honda S660 '15",
+    "category": "Gr.N",
+    "manufacturer": "Honda"
+  },
+  {
+    "name": "Porsche 911 GT3 (996) '01",
+    "category": "Gr.N",
+    "manufacturer": "Porsche"
+  },
+  {
+    "name": "Porsche 911 GT3 (997) '09",
+    "category": "Gr.N",
+    "manufacturer": "Porsche"
+  },
+  {
+    "name": "McLaren P1 GTR '16",
+    "category": "Gr.N",
+    "manufacturer": "McLaren"
+  },
+  {
+    "name": "Jaguar E-type Coupé '61",
+    "category": "Gr.N",
+    "manufacturer": "Jaguar"
+  },
+  {
+    "name": "Ferrari F50 '95",
+    "category": "Gr.N",
+    "manufacturer": "Ferrari"
+  },
+  {
+    "name": "Aston Martin DB3S '53",
+    "category": "Gr.X",
+    "manufacturer": "Aston Martin"
+  },
+  {
+    "name": "GReddy Fugu Z",
+    "category": "Gr.N",
+    "manufacturer": "Greddy"
+  },
+  {
+    "name": "Porsche 356 A/1500 GS GT Carrera Speedster '56",
+    "category": "Gr.N",
+    "manufacturer": "Porsche"
+  },
+  {
+    "name": "Toyota GR Supra RZ '19",
+    "category": "Gr.N",
+    "manufacturer": "Toyota"
+  },
+  {
+    "name": "Toyota Tundra TRD Pro '19",
+    "category": "Gr.N",
+    "manufacturer": "Toyota"
+  },
+  {
+    "name": "Radical SR3 SL '13",
+    "category": "Gr.N",
+    "manufacturer": "Radical"
+  },
+  {
+    "name": "Honda Fit Hybrid '14",
+    "category": "Gr.N",
+    "manufacturer": "Honda"
+  },
+  {
+    "name": "Dallara SF19 Super Formula / Toyota '19",
+    "category": "Gr.X",
+    "manufacturer": "Super Formula (Dallara)"
+  },
+  {
+    "name": "Dallara SF19 Super Formula / Honda '19",
+    "category": "Gr.X",
+    "manufacturer": "Super Formula (Dallara)"
+  },
+  {
+    "name": "Porsche 962 C '88",
+    "category": "Gr.1",
+    "manufacturer": "Porsche"
+  },
+  {
+    "name": "Gran Turismo Red Bull X2019 Competition",
+    "category": "Gr.X",
+    "manufacturer": "Gran Turismo"
+  },
+  {
+    "name": "Porsche 356 A/1500 GS Carrera '56",
+    "category": "Gr.N",
+    "manufacturer": "Porsche"
+  },
+  {
+    "name": "Jaguar D-type '54",
+    "category": "Gr.X",
+    "manufacturer": "Jaguar"
+  },
+  {
+    "name": "Dodge Super Bee '70",
+    "category": "Gr.N",
+    "manufacturer": "Dodge"
+  },
+  {
+    "name": "Mazda Demio XD Touring '15",
+    "category": "Gr.N",
+    "manufacturer": "Mazda"
+  },
+  {
+    "name": "Mitsubishi GTO Twin Turbo '91",
+    "category": "Gr.N",
+    "manufacturer": "Mitsubishi"
+  },
+  {
+    "name": "Porsche 911 Turbo (930) '81",
+    "category": "Gr.N",
+    "manufacturer": "Porsche"
+  },
+  {
+    "name": "Chevrolet Camaro ZL1 1LE Package '18",
+    "category": "Gr.N",
+    "manufacturer": "Chevrolet"
+  },
+  {
+    "name": "Mercedes-Benz 300 SEL 6.8 AMG '71",
+    "category": "Gr.X",
+    "manufacturer": "AMG"
+  },
+  {
+    "name": "BMW M3 Coupé '03",
+    "category": "Gr.N",
+    "manufacturer": "BMW"
+  },
+  {
+    "name": "Porsche Taycan Turbo S '19",
+    "category": "Gr.X",
+    "manufacturer": "Porsche"
+  },
+  {
+    "name": "Ford Shelby GT350R '16",
+    "category": "Gr.N",
+    "manufacturer": "Ford"
+  },
+  {
+    "name": "Lamborghini Aventador LP 750-4 Superveloce '15",
+    "category": "Gr.N",
+    "manufacturer": "Lamborghini"
+  },
+  {
+    "name": "Porsche Carrera GT '04",
+    "category": "Gr.N",
+    "manufacturer": "Porsche"
+  },
+  {
+    "name": "Aston Martin DBR9 GT1 '10",
+    "category": "Gr.3",
+    "manufacturer": "Aston Martin"
+  },
+  {
+    "name": "Caterham Seven Superlight R500 '08",
+    "category": "Gr.N",
+    "manufacturer": "Caterham"
+  },
+  {
+    "name": "Jaguar Vision Gran Turismo Coupé",
+    "category": "Gr.X",
+    "manufacturer": "Jaguar"
+  },
+  {
+    "name": "Mercedes-Benz CLK-LM '98",
+    "category": "Gr.2",
+    "manufacturer": "Mercedes-Benz"
+  },
+  {
+    "name": "RUF CTR3 '07",
+    "category": "Gr.N",
+    "manufacturer": "RUF"
+  },
+  {
+    "name": "Toyota GR Supra Race Car '19",
+    "category": "Gr.4",
+    "manufacturer": "Toyota"
+  },
+  {
+    "name": "Porsche 911 GT1 Strassenversion '97",
+    "category": "Gr.N",
+    "manufacturer": "Porsche"
+  },
+  {
+    "name": "Toyota Crown Athlete G '13",
+    "category": "Gr.N",
+    "manufacturer": "Toyota"
+  },
+  {
+    "name": "Ford GT '17",
+    "category": "Gr.N",
+    "manufacturer": "Ford"
+  },
+  {
+    "name": "Volkswagen Golf I GTI '83",
+    "category": "Gr.N",
+    "manufacturer": "Volkswagen"
+  },
+  {
+    "name": "Porsche 911 Carrera RS Clubsport (993) '95",
+    "category": "Gr.N",
+    "manufacturer": "Porsche"
+  },
+  {
+    "name": "Audi R8 LMS Evo '19",
+    "category": "Gr.3",
+    "manufacturer": "Audi"
+  },
+  {
+    "name": "Dodge Charger SRT Hellcat Safety Car",
+    "category": "Gr.X",
+    "manufacturer": "Dodge"
+  },
+  {
+    "name": "Renault Sport Mégane R.S. Trophy Safety Car",
+    "category": "Gr.X",
+    "manufacturer": "Renault"
+  },
+  {
+    "name": "Toyota Crown Athlete G Safety Car",
+    "category": "Gr.X",
+    "manufacturer": "Toyota"
+  },
+  {
+    "name": "BAC Mono '16",
+    "category": "Gr.N",
+    "manufacturer": "BAC"
+  },
+  {
+    "name": "Porsche 917K '70",
+    "category": "Gr.X",
+    "manufacturer": "Porsche"
+  },
+  {
+    "name": "Alfa Romeo Giulia GTAm '20",
+    "category": "Gr.N",
+    "manufacturer": "Alfa Romeo"
+  },
+  {
+    "name": "Audi R8 Coupé V10 plus '16",
+    "category": "Gr.N",
+    "manufacturer": "Audi"
+  },
+  {
+    "name": "Subaru BRZ STI Sport '18",
+    "category": "Gr.N",
+    "manufacturer": "Subaru"
+  },
+  {
+    "name": "Lambo V12 Vision Gran Turismo",
+    "category": "Gr.X",
+    "manufacturer": "Lamborghini"
+  },
+  {
+    "name": "Alfa Romeo 8C 2900B Touring Berlinetta '38",
+    "category": "Gr.N",
+    "manufacturer": "Alfa Romeo"
+  },
+  {
+    "name": "Mercedes-AMG GT R '17",
+    "category": "Gr.N",
+    "manufacturer": "AMG"
+  },
+  {
+    "name": "Jaguar Vision Gran Turismo SV",
+    "category": "Gr.X",
+    "manufacturer": "Jaguar"
+  },
+  {
+    "name": "Toyota GR Supra RZ '20",
+    "category": "Gr.N",
+    "manufacturer": "Toyota"
+  },
+  {
+    "name": "MAZDA RX-VISION GT3 CONCEPT",
+    "category": "Gr.3",
+    "manufacturer": "Mazda"
+  },
+  {
+    "name": "Ford Focus RS '18",
+    "category": "Gr.N",
+    "manufacturer": "Ford"
+  },
+  {
+    "name": "Maserati Merak SS '80",
+    "category": "Gr.N",
+    "manufacturer": "Maserati"
+  },
+  {
+    "name": "BMW 3.0 CSL '73",
+    "category": "Gr.N",
+    "manufacturer": "BMW"
+  },
+  {
+    "name": "Wicked Fabrication GT 51",
+    "category": "Gr.N",
+    "manufacturer": "Wicked Fabrication"
+  },
+  {
+    "name": "Mitsubishi Lancer Evolution IX MR GSR '06",
+    "category": "Gr.N",
+    "manufacturer": "Mitsubishi"
+  },
+  {
+    "name": "Roadster Shop Rampage",
+    "category": "Gr.N",
+    "manufacturer": "Roadster Shop"
+  },
+  {
+    "name": "Mazda RX-8 Spirit R '12",
+    "category": "Gr.N",
+    "manufacturer": "Mazda"
+  },
+  {
+    "name": "Mercedes-Benz S Barker Tourer '29",
+    "category": "Gr.N",
+    "manufacturer": "Mercedes-Benz"
+  },
+  {
+    "name": "Nissan Fairlady Z 432 '69",
+    "category": "Gr.N",
+    "manufacturer": "Nissan"
+  },
+  {
+    "name": "Jeep Willys MB '45",
+    "category": "Gr.N",
+    "manufacturer": "Jeep"
+  },
+  {
+    "name": "Porsche 911 Carrera RS (964) '92",
+    "category": "Gr.N",
+    "manufacturer": "Porsche"
+  },
+  {
+    "name": "Subaru Impreza Sedan WRX STi '04",
+    "category": "Gr.N",
+    "manufacturer": "Subaru"
+  },
+  {
+    "name": "Ferrari FXX K '14",
+    "category": "Gr.N",
+    "manufacturer": "Ferrari"
+  },
+  {
+    "name": "Ferrari Testarossa '91",
+    "category": "Gr.N",
+    "manufacturer": "Ferrari"
+  },
+  {
+    "name": "Ford GT Race Car '18",
+    "category": "Gr.3",
+    "manufacturer": "Ford"
+  },
+  {
+    "name": "De Tomaso Mangusta '69",
+    "category": "Gr.N",
+    "manufacturer": "De Tomaso"
+  },
+  {
+    "name": "FIAT Abarth 595 Esseesse '70",
+    "category": "Gr.N",
+    "manufacturer": "Abarth"
+  },
+  {
+    "name": "Porsche 911 Carrera RS (993) '95",
+    "category": "Gr.N",
+    "manufacturer": "Porsche"
+  },
+  {
+    "name": "Porsche 911 Turbo S Leichtbau (964) '93",
+    "category": "Gr.N",
+    "manufacturer": "Porsche"
+  },
+  {
+    "name": "Mercedes-Benz 300 SL (W194) '52",
+    "category": "Gr.X",
+    "manufacturer": "Mercedes-Benz"
+  },
+  {
+    "name": "Autobianchi A112 Abarth '85",
+    "category": "Gr.N",
+    "manufacturer": "Autobianchi"
+  },
+  {
+    "name": "Ferrari 308 GTB '75",
+    "category": "Gr.N",
+    "manufacturer": "Ferrari"
+  },
+  {
+    "name": "1932 Ford Roadster",
+    "category": "Gr.N",
+    "manufacturer": "Ford"
+  },
+  {
+    "name": "Aston Martin DB5 '64",
+    "category": "Gr.N",
+    "manufacturer": "Aston Martin"
+  },
+  {
+    "name": "Porsche Spyder type 550/1500RS '55",
+    "category": "Gr.X",
+    "manufacturer": "Porsche"
+  },
+  {
+    "name": "Aston Martin Vantage '18",
+    "category": "Gr.N",
+    "manufacturer": "Aston Martin"
+  },
+  {
+    "name": "Chevrolet Corvette C7 ZR1 '19",
+    "category": "Gr.N",
+    "manufacturer": "Chevrolet"
+  },
+  {
+    "name": "Toyota Trueno 3door 1600GT APEX (AE86 Shuichi Shigeno Version)",
+    "category": "Gr.N",
+    "manufacturer": "Toyota"
+  },
+  {
+    "name": "Nissan GT-R NISMO GT3 '18",
+    "category": "Gr.3",
+    "manufacturer": "Nissan"
+  },
+  {
+    "name": "Toyota GR Yaris 1st Edition RZ \"High performance\" '20",
+    "category": "Gr.N",
+    "manufacturer": "Toyota"
+  },
+  {
+    "name": "Porsche 917 LIVING LEGEND",
+    "category": "Gr.X",
+    "manufacturer": "Porsche"
+  },
+  {
+    "name": "BMW M3 '89",
+    "category": "Gr.N",
+    "manufacturer": "BMW"
+  },
+  {
+    "name": "BMW 3.0 CSL '71",
+    "category": "Gr.N",
+    "manufacturer": "BMW"
+  },
+  {
+    "name": "Suzuki Swift Sport '17",
+    "category": "Gr.N",
+    "manufacturer": "Suzuki"
+  },
+  {
+    "name": "Alpine A220 Race Car '68",
+    "category": "Gr.X",
+    "manufacturer": "Alpine"
+  },
+  {
+    "name": "Mercedes-AMG C 63 S '15",
+    "category": "Gr.N",
+    "manufacturer": "AMG"
+  },
+  {
+    "name": "Porsche 918 Spyder '13",
+    "category": "Gr.N",
+    "manufacturer": "Porsche"
+  },
+  {
+    "name": "Pontiac GTO 'The Judge' '69",
+    "category": "Gr.N",
+    "manufacturer": "Pontiac"
+  },
+  {
+    "name": "Chevrolet Corvette (C1) '58",
+    "category": "Gr.N",
+    "manufacturer": "Chevrolet"
+  },
+  {
+    "name": "Ford Sierra RS 500 Cosworth '87",
+    "category": "Gr.N",
+    "manufacturer": "Ford"
+  },
+  {
+    "name": "Honda Civic Type R Limited Edition (FK8) '20",
+    "category": "Gr.N",
+    "manufacturer": "Honda"
+  },
+  {
+    "name": "RUF RGT 4.2 '16",
+    "category": "Gr.N",
+    "manufacturer": "RUF"
+  },
+  {
+    "name": "Ferrari F8 Tributo '19",
+    "category": "Gr.N",
+    "manufacturer": "Ferrari"
+  },
+  {
+    "name": "Ferrari 812 Superfast '17",
+    "category": "Gr.N",
+    "manufacturer": "Ferrari"
+  },
+  {
+    "name": "Toyota Celica GT-FOUR (ST205) '94",
+    "category": "Gr.N",
+    "manufacturer": "Toyota"
+  },
+  {
+    "name": "Bugatti Chiron '16",
+    "category": "Gr.N",
+    "manufacturer": "Bugatti"
+  },
+  {
+    "name": "Subaru BRZ GT300 '21",
+    "category": "Gr.3",
+    "manufacturer": "Subaru"
+  },
+  {
+    "name": "McLaren MP4/4 '88",
+    "category": "Gr.X",
+    "manufacturer": "McLaren"
+  },
+  {
+    "name": "SUZUKI Vision Gran Turismo",
+    "category": "Gr.X",
+    "manufacturer": "Suzuki"
+  },
+  {
+    "name": "Nissan Silvia spec-R Aero (S15) Touring Car",
+    "category": "Gr.4",
+    "manufacturer": "Nissan"
+  },
+  {
+    "name": "Porsche Vision Gran Turismo",
+    "category": "Gr.X",
+    "manufacturer": "Porsche"
+  },
+  {
+    "name": "Jaguar Vision Gran Turismo Roadster",
+    "category": "Gr.X",
+    "manufacturer": "Jaguar"
+  },
+  {
+    "name": "Suzuki Swift Sport KATANA Edition Gr.4",
+    "category": "Gr.4",
+    "manufacturer": "Suzuki"
+  },
+  {
+    "name": "Toyota GR86 RZ '21",
+    "category": "Gr.N",
+    "manufacturer": "Toyota"
+  },
+  {
+    "name": "Volvo V40 T5 R-Design '13",
+    "category": "Gr.N",
+    "manufacturer": "Volvo"
+  },
+  {
+    "name": "BMW M2 Competition '18",
+    "category": "Gr.N",
+    "manufacturer": "BMW"
+  },
+  {
+    "name": "Mercedes-AMG GT Black Series '20",
+    "category": "Gr.N",
+    "manufacturer": "AMG"
+  },
+  {
+    "name": "Dodge Challenger SRT Demon '18",
+    "category": "Gr.N",
+    "manufacturer": "Dodge"
+  },
+  {
+    "name": "Ford Mustang Boss 429 '69",
+    "category": "Gr.N",
+    "manufacturer": "Ford"
+  },
+  {
+    "name": "Porsche Cayman GT4 '16",
+    "category": "Gr.N",
+    "manufacturer": "Porsche"
+  },
+  {
+    "name": "Maserati A6GCS/53 Spyder '54",
+    "category": "Gr.X",
+    "manufacturer": "Maserati"
+  },
+  {
+    "name": "Porsche Carrera GTS (904) '64",
+    "category": "Gr.X",
+    "manufacturer": "Porsche"
+  },
+  {
+    "name": "Nissan Skyline Super Silhouette Group 5 '84",
+    "category": "Gr.3",
+    "manufacturer": "Nissan"
+  },
+  {
+    "name": "Toyota Alphard Executive Lounge '18",
+    "category": "Gr.N",
+    "manufacturer": "Toyota"
+  },
+  {
+    "name": "MAZDA RX-VISION '15",
+    "category": "Gr.N",
+    "manufacturer": "Mazda"
+  },
+  {
+    "name": "TOYOTA GR010 HYBRID '21",
+    "category": "Gr.1",
+    "manufacturer": "Toyota"
+  },
+  {
+    "name": "Genesis G70 3.3T AWD Prestige Package '22",
+    "category": "Gr.N",
+    "manufacturer": "Genesis"
+  },
+  {
+    "name": "Genesis G70 GR4",
+    "category": "Gr.4",
+    "manufacturer": "Genesis"
+  },
+  {
+    "name": "Genesis X GR3",
+    "category": "Gr.3",
+    "manufacturer": "Genesis"
+  },
+  {
+    "name": "Nissan Z Performance '23",
+    "category": "Gr.N",
+    "manufacturer": "Nissan"
+  },
+  {
+    "name": "Subaru BRZ S '21",
+    "category": "Gr.N",
+    "manufacturer": "Subaru"
+  },
+  {
+    "name": "Porsche Vision Gran Turismo Spyder",
+    "category": "Gr.X",
+    "manufacturer": "Porsche"
+  },
+  {
+    "name": "SUZUKI Vision Gran Turismo (Gr.3 Version)",
+    "category": "Gr.3",
+    "manufacturer": "Suzuki"
+  },
+  {
+    "name": "Porsche 911 Carrera RS (901) '73",
+    "category": "Gr.N",
+    "manufacturer": "Porsche"
+  },
+  {
+    "name": "Ferrari Vision Gran Turismo",
+    "category": "Gr.X",
+    "manufacturer": "Ferrari"
+  },
+  {
+    "name": "Volkswagen ID.R '19",
+    "category": "Gr.X",
+    "manufacturer": "Volkswagen"
+  },
+  {
+    "name": "Mazda Roadster NR-A (ND) '22",
+    "category": "Gr.N",
+    "manufacturer": "Mazda"
+  },
+  {
+    "name": "Nissan Silvia K's Type S (S14) '94",
+    "category": "Gr.N",
+    "manufacturer": "Nissan"
+  },
+  {
+    "name": "Citroën DS 21 Pallas '70",
+    "category": "Gr.N",
+    "manufacturer": "Citroen"
+  },
+  {
+    "name": "Chevrolet Corvette C8 Stingray '20",
+    "category": "Gr.N",
+    "manufacturer": "Chevrolet"
+  },
+  {
+    "name": "Porsche 959 '87",
+    "category": "Gr.N",
+    "manufacturer": "Porsche"
+  },
+  {
+    "name": "NISMO 400R '95",
+    "category": "Gr.N",
+    "manufacturer": "NISMO"
+  },
+  {
+    "name": "MAZDA3 X Burgundy Selection '19",
+    "category": "Gr.N",
+    "manufacturer": "Mazda"
+  },
+  {
+    "name": "Greening Auto Company Maverick",
+    "category": "Gr.N",
+    "manufacturer": "Greening Auto Company"
+  },
+  {
+    "name": "Audi RS 5 Turbo DTM '19",
+    "category": "Gr.2",
+    "manufacturer": "Audi"
+  },
+  {
+    "name": "Nissan GT-R NISMO (R32) '90",
+    "category": "Gr.N",
+    "manufacturer": "Nissan"
+  },
+  {
+    "name": "Honda RA272 '65",
+    "category": "Gr.X",
+    "manufacturer": "Honda"
+  },
+  {
+    "name": "Garage RCR Civic",
+    "category": "Gr.N",
+    "manufacturer": "Garage RCR"
+  },
+  {
+    "name": "Dallara SF23 Super Formula/Honda '23",
+    "category": "Gr.X",
+    "manufacturer": "Super Formula (Dallara)"
+  },
+  {
+    "name": "Dallara SF23 Super Formula/Toyota '23",
+    "category": "Gr.X",
+    "manufacturer": "Super Formula (Dallara)"
+  },
+  {
+    "name": "Alfa Romeo Giulia Sprint GT Veloce '67",
+    "category": "Gr.N",
+    "manufacturer": "Alfa Romeo"
+  },
+  {
+    "name": "Mercedes-AMG GT3 '20",
+    "category": "Gr.3",
+    "manufacturer": "AMG"
+  },
+  {
+    "name": "Aston Martin Valkyrie '21",
+    "category": "Gr.N",
+    "manufacturer": "Aston Martin"
+  },
+  {
+    "name": "Maserati MC20 '20",
+    "category": "Gr.N",
+    "manufacturer": "Maserati"
+  },
+  {
+    "name": "Toyota Ambulance Himedic '21",
+    "category": "Gr.X",
+    "manufacturer": "Toyota"
+  },
+  {
+    "name": "Toyota GR Corolla MORIZO Edition '22",
+    "category": "Gr.N",
+    "manufacturer": "Toyota"
+  },
+  {
+    "name": "Honda Civic Type R (FL5) '22",
+    "category": "Gr.N",
+    "manufacturer": "Honda"
+  },
+  {
+    "name": "MAZDA3 Gr.4",
+    "category": "Gr.4",
+    "manufacturer": "Mazda"
+  },
+  {
+    "name": "Dodge Charger R/T 426 Hemi '68",
+    "category": "Gr.N",
+    "manufacturer": "Dodge"
+  },
+  {
+    "name": "Porsche 911 GT3 RS (992) '22",
+    "category": "Gr.N",
+    "manufacturer": "Porsche"
+  },
+  {
+    "name": "Tesla Model 3 Performance '23",
+    "category": "Gr.X",
+    "manufacturer": "Tesla"
+  },
+  {
+    "name": "BVLGARI Aluminium Vision Gran Turismo",
+    "category": "Gr.X",
+    "manufacturer": "BVLGARI"
+  },
+  {
+    "name": "Škoda Vision Gran Turismo",
+    "category": "Gr.X",
+    "manufacturer": "Skoda"
+  },
+  {
+    "name": "Genesis X Gran Berlinetta Vision Gran Turismo Concept",
+    "category": "Gr.X",
+    "manufacturer": "Genesis"
+  },
+  {
+    "name": "Genesis X Gran Racer Vision Gran Turismo Concept",
+    "category": "Gr.1",
+    "manufacturer": "Genesis"
+  },
+  {
+    "name": "Suzuki Jimny XC '18",
+    "category": "Gr.N",
+    "manufacturer": "Suzuki"
+  },
+  {
+    "name": "AFEELA Prototype 2024",
+    "category": "Gr.X",
+    "manufacturer": "AFEELA"
+  },
+  {
+    "name": "Renault R4 GTL '85",
+    "category": "Gr.N",
+    "manufacturer": "Renault"
+  },
+  {
+    "name": "Lamborghini Urus '18",
+    "category": "Gr.N",
+    "manufacturer": "Lamborghini"
+  },
+  {
+    "name": "Volvo 240 SE Estate '93",
+    "category": "Gr.N",
+    "manufacturer": "Volvo"
+  },
+  {
+    "name": "Subaru Impreza Rally Car '98",
+    "category": "Gr.B",
+    "manufacturer": "Subaru"
+  },
+  {
+    "name": "BMW M3 '97",
+    "category": "Gr.N",
+    "manufacturer": "BMW"
+  },
+  {
+    "name": "Nissan GT-R Premium edition T-spec '24",
+    "category": "Gr.N",
+    "manufacturer": "Nissan"
+  },
+  {
+    "name": "Toyota Hiace Van DX '16",
+    "category": "Gr.N",
+    "manufacturer": "Toyota"
+  },
+  {
+    "name": "Ford Escort RS Cosworth '92",
+    "category": "Gr.N",
+    "manufacturer": "Ford"
+  },
+  {
+    "name": "Mercedes-Benz Unimog Type 411 '62",
+    "category": "Gr.N",
+    "manufacturer": "Mercedes-Benz"
+  },
+  {
+    "name": "Mercedes-Benz W 196 R '55",
+    "category": "Gr.X",
+    "manufacturer": "Mercedes-Benz"
+  },
+  {
+    "name": "Porsche 911 Turbo S (992) '20",
+    "category": "Gr.N",
+    "manufacturer": "Porsche"
+  },
+  {
+    "name": "Suzuki Jimny Sierra JC '18",
+    "category": "Gr.N",
+    "manufacturer": "Suzuki"
+  },
+  {
+    "name": "Porsche Mission X '23",
+    "category": "Gr.X",
+    "manufacturer": "Porsche"
+  },
+  {
+    "name": "Hyundai IONIQ 5 N '24",
+    "category": "Gr.N",
+    "manufacturer": "Hyundai"
+  },
+  {
+    "name": "Gran Turismo F3500-A",
+    "category": "Gr.X",
+    "manufacturer": "Gran Turismo"
+  },
+  {
+    "name": "Honda Civic Si Extra (EF) '87",
+    "category": "Gr.N",
+    "manufacturer": "Honda"
+  },
+  {
+    "name": "Peugeot 205 GTI '88",
+    "category": "Gr.N",
+    "manufacturer": "Peugeot"
+  },
+  {
+    "name": "Toyota C-HR S '18",
+    "category": "Gr.N",
+    "manufacturer": "Toyota"
+  },
+  {
+    "name": "Mazda CX-30 X Smart Edition '21",
+    "category": "Gr.N",
+    "manufacturer": "Mazda"
+  },
+  {
+    "name": "Renault Kangoo 1.4 '01",
+    "category": "Gr.N",
+    "manufacturer": "Renault"
+  },
+  {
+    "name": "Nissan Qashqai Tekna 190 2wd e-Power '22",
+    "category": "Gr.N",
+    "manufacturer": "Nissan"
+  },
+  {
+    "name": "NISMO R34 GT-R Z-tune '05",
+    "category": "Gr.N",
+    "manufacturer": "NISMO"
+  },
+  {
+    "name": "Chevrolet Corvette Z06 (C5) '01",
+    "category": "Gr.N",
+    "manufacturer": "Chevrolet"
+  },
+  {
+    "name": "Suzuki Carry KC '12",
+    "category": "Gr.N",
+    "manufacturer": "Suzuki"
+  },
+  {
+    "name": "Honda CR-V e:HEV EX・Black Edition '21",
+    "category": "Gr.N",
+    "manufacturer": "Honda"
+  },
+  {
+    "name": "Citroën BX 19 TRS '87",
+    "category": "Gr.N",
+    "manufacturer": "Citroen"
+  },
+  {
+    "name": "Peugeot SUV 2008 Allure '21",
+    "category": "Gr.N",
+    "manufacturer": "Peugeot"
+  },
+  {
+    "name": "FIAT Panda 30 CL '85",
+    "category": "Gr.N",
+    "manufacturer": "Fiat"
+  },
+  {
+    "name": "Honda N-ONE RS '22",
+    "category": "Gr.N",
+    "manufacturer": "Honda"
+  },
+  {
+    "name": "Opel Corsa GSE Vision Gran Turismo",
+    "category": "Gr.X",
+    "manufacturer": "Opel"
+  },
+  {
+    "name": "MAZDA SPIRIT RACING ROADSTER 12R '25",
+    "category": "Gr.N",
+    "manufacturer": "Mazda"
+  },
+  {
+    "name": "AFEELA 1 '26",
+    "category": "Gr.X",
+    "manufacturer": "AFEELA"
+  },
+  {
+    "name": "Chevrolet Corvette CX Concept '25",
+    "category": "Gr.X",
+    "manufacturer": "Chevrolet"
+  },
+  {
+    "name": "Chevrolet Corvette CX.R Vision Gran Turismo Concept",
+    "category": "Gr.X",
+    "manufacturer": "Chevrolet"
+  },
+  {
+    "name": "Toyota RAV4 Adventure '20",
+    "category": "Gr.N",
+    "manufacturer": "Toyota"
+  },
+  {
+    "name": "Toyota Land Cruiser FJ40V '74",
+    "category": "Gr.N",
+    "manufacturer": "Toyota"
+  },
+  {
+    "name": "Hyundai ELANTRA N '23",
+    "category": "Gr.N",
+    "manufacturer": "Hyundai"
+  },
+  {
+    "name": "Polestar 5 Performance '26",
+    "category": "Gr.X",
+    "manufacturer": "Mine's"
+  },
+  {
+    "name": "Ferrari 296 GTB '22",
+    "category": "Gr.N",
+    "manufacturer": "Ferrari"
+  },
+  {
+    "name": "Ferrari 296 GT3 '23",
+    "category": "Gr.3",
+    "manufacturer": "Ferrari"
+  },
+  {
+    "name": "Gran Turismo F3500-B",
+    "category": "Gr.X",
+    "manufacturer": "Gran Turismo"
+  },
+  {
+    "name": "Hyundai ELANTRA N TC '24",
+    "category": "Gr.4",
+    "manufacturer": "Hyundai"
+  },
+  {
+    "name": "Renault Espace F1 '95",
+    "category": "Gr.X",
+    "manufacturer": "Renault"
+  },
+  {
+    "name": "Chevrolet Camaro 1969 Race-Mod",
+    "category": "Gr.N",
+    "manufacturer": "Chevrolet"
+  },
+  {
+    "name": "Xiaomi SU7 Ultra '25",
+    "category": "Gr.X",
+    "manufacturer": "Xiaomi"
+  },
+  {
+    "name": "Chevrolet Chevelle SS 454 Sport Coupé '70",
+    "category": "Gr.N",
+    "manufacturer": "Chevrolet"
+  },
+  {
+    "name": "Porsche 911 GT3 R (992) '22",
+    "category": "Gr.3",
+    "manufacturer": "Porsche"
+  },
+  {
+    "name": "Renault Captur S Edition TCe 140 '21",
+    "category": "Gr.N",
+    "manufacturer": "Renault"
+  },
+  {
+    "name": "Yangwang U9 '24",
+    "category": "Gr.X",
+    "manufacturer": "Yangwang"
+  },
+  {
+    "name": "Renault Twingo '93",
+    "category": "Gr.N",
+    "manufacturer": "Renault"
+  },
+  {
+    "name": "BMW M Hybrid V8 '25",
+    "category": "Gr.1",
+    "manufacturer": "BMW"
+  },
+  {
+    "name": "Ferrari 499P '23",
+    "category": "Gr.1",
+    "manufacturer": "Ferrari"
+  },
+  {
+    "name": "Peugeot 9X8 '25",
+    "category": "Gr.1",
+    "manufacturer": "Peugeot"
+  },
+  {
+    "name": "Porsche 963 '24",
+    "category": "Gr.1",
+    "manufacturer": "Porsche"
+  },
+  {
+    "name": "Porsche 911 Turbo S Safety Car (992)",
+    "category": "Gr.X",
+    "manufacturer": "Porsche"
+  },
+  {
+    "name": "MAZDA RX-VISION GT3 EVO '26",
+    "category": "Gr.3",
+    "manufacturer": "Mazda"
+  },
+  {
+    "name": "Hyundai IONIQ 6 N '25",
+    "category": "Gr.N",
+    "manufacturer": "Hyundai"
+  },
+  {
+    "name": "Toyota Mark II Tourer V '97",
+    "category": "Gr.N",
+    "manufacturer": "Toyota"
+  },
+  {
+    "name": "Toyota Chaser Tourer V '97",
+    "category": "Gr.N",
+    "manufacturer": "Toyota"
+  },
+  {
+    "name": "Alfa Romeo 155 2.5 V6 TI '93",
+    "category": "Gr.4",
+    "manufacturer": "Alfa Romeo"
+  },
+  {
+    "name": "Citroën 2 CV 6 Charleston '86",
+    "category": "Gr.N",
+    "manufacturer": "Citroen"
+  },
+  {
+    "name": "Ferrari F355 Berlinetta '94",
+    "category": "Gr.N",
+    "manufacturer": "Ferrari"
+  },
+  {
+    "name": "Honda Step WGN Spada Premium Line '23",
+    "category": "Gr.N",
+    "manufacturer": "Honda"
+  },
+  {
+    "name": "Xiaomi Vision Gran Turismo",
+    "category": "Gr.X",
+    "manufacturer": "Xiaomi"
+  },
+  {
+    "name": "Honda Civic SiR･II (EG) '93",
+    "category": "Gr.N",
+    "manufacturer": "Honda"
+  },
+  {
+    "name": "Mazda RX-7 GT-X (FC) '90",
+    "category": "Gr.N",
+    "manufacturer": "Mazda"
+  },
+  {
+    "name": "Subaru Impreza Coupe WRX Type R STi Version VI '99",
+    "category": "Gr.N",
+    "manufacturer": "Subaru"
+  },
+  {
+    "name": "Mercedes-Benz 300 SL Coupé '54",
+    "category": "Gr.N",
+    "manufacturer": "Mercedes-Benz"
+  },
+  {
+    "name": "Honda NSX Type R '02",
+    "category": "Gr.N",
+    "manufacturer": "Honda"
+  },
+  {
+    "name": "Chevrolet Corvette Stingray L46 350 (C3) '69",
+    "category": "Gr.N",
+    "manufacturer": "Chevrolet"
+  },
+  {
+    "name": "Subaru Impreza 22B-STi Version '98",
+    "category": "Gr.N",
+    "manufacturer": "Subaru"
+  },
+  {
+    "name": "Nissan Fairlady 240ZG (HS30) '71",
+    "category": "Gr.N",
+    "manufacturer": "Nissan"
+  },
+  {
+    "name": "Nissan GT-R GT500 '99",
+    "category": "Gr.3",
+    "manufacturer": "Nissan"
+  },
+  {
+    "name": "Nissan Skyline GT-R V･spec (R33) '97",
+    "category": "Gr.N",
+    "manufacturer": "Nissan"
+  },
+  {
+    "name": "Mitsubishi FTO GP Version R '97",
+    "category": "Gr.N",
+    "manufacturer": "Mitsubishi"
+  },
+  {
+    "name": "Honda S2000 '99",
+    "category": "Gr.N",
+    "manufacturer": "Honda"
+  },
+  {
+    "name": "Lancia Stratos '73",
+    "category": "Gr.N",
+    "manufacturer": "Lancia"
+  },
+  {
+    "name": "Jaguar XJ220 '92",
+    "category": "Gr.N",
+    "manufacturer": "Jaguar"
+  },
+  {
+    "name": "Mercedes-Benz 190 E 2.5-16 Evolution II '91",
+    "category": "Gr.N",
+    "manufacturer": "Mercedes-Benz"
+  },
+  {
+    "name": "Toyota 2000GT '67",
+    "category": "Gr.N",
+    "manufacturer": "Toyota"
+  },
+  {
+    "name": "Toyota Corolla Levin 3door 1600GT APEX (AE86) '83",
+    "category": "Gr.N",
+    "manufacturer": "Toyota"
+  },
+  {
+    "name": "BMW Z4 3.0i '03",
+    "category": "Gr.N",
+    "manufacturer": "BMW"
+  },
+  {
+    "name": "Plymouth Superbird '70",
+    "category": "Gr.N",
+    "manufacturer": "Plymouth"
+  },
+  {
+    "name": "Honda Civic Si Group A version '87",
+    "category": "Gr.X",
+    "manufacturer": "Honda"
+  },
+  {
+    "name": "Honda Integra Type R (DC2) '95",
+    "category": "Gr.N",
+    "manufacturer": "Honda"
+  },
+  {
+    "name": "Nissan Fairlady Z 300ZX TwinTurbo 2seater (Z32) '89",
+    "category": "Gr.N",
+    "manufacturer": "Nissan"
+  },
+  {
+    "name": "Renault Avantime 3.0 V6 24V '02",
+    "category": "Gr.N",
+    "manufacturer": "Renault"
+  },
+  {
+    "name": "Lancia Delta HF Integrale Rally Car '92",
+    "category": "Gr.B",
+    "manufacturer": "Lancia"
+  },
+  {
+    "name": "Nissan Skyline GT-R V･spec II (R32) '94",
+    "category": "Gr.N",
+    "manufacturer": "Nissan"
+  },
+  {
+    "name": "Suzuki Cappuccino (EA11R) '91",
+    "category": "Gr.N",
+    "manufacturer": "Suzuki"
+  },
+  {
+    "name": "Nissan Silvia K's Aero (S14) '96",
+    "category": "Gr.N",
+    "manufacturer": "Nissan"
+  },
+  {
+    "name": "Toyota Celica GT-FOUR Rally Car (ST205) '95",
+    "category": "Gr.B",
+    "manufacturer": "Toyota"
+  },
+  {
+    "name": "Mitsubishi Lancer Evolution VIII MR GSR '04",
+    "category": "Gr.N",
+    "manufacturer": "Mitsubishi"
+  },
+  {
+    "name": "Suzuki V6 Escudo Pikes Peak Special '98",
+    "category": "Gr.X",
+    "manufacturer": "Suzuki"
+  },
+  {
+    "name": "Toyota Sprinter Trueno 3door 1600GT APEX (AE86) '83",
+    "category": "Gr.N",
+    "manufacturer": "Toyota"
+  },
+  {
+    "name": "Chevrolet Corvette Sting Ray Sport Coupe (C2) '63",
+    "category": "Gr.N",
+    "manufacturer": "Chevrolet"
+  },
+  {
+    "name": "Toyota Supra RZ '97",
+    "category": "Gr.N",
+    "manufacturer": "Toyota"
+  },
+  {
+    "name": "Honda Civic Type R (EK) '97",
+    "category": "Gr.N",
+    "manufacturer": "Honda"
+  },
+  {
+    "name": "Lancia Delta HF Integrale Evoluzione '91",
+    "category": "Gr.N",
+    "manufacturer": "Lancia"
+  },
+  {
+    "name": "Nissan Skyline 2000GT-R (KPGC110) '73",
+    "category": "Gr.N",
+    "manufacturer": "Nissan"
+  },
+  {
+    "name": "Nissan Skyline Hard Top 2000GT-R (KPGC10) '70",
+    "category": "Gr.N",
+    "manufacturer": "Nissan"
+  },
+  {
+    "name": "Toyota Supra 3.0GT Turbo A '88",
+    "category": "Gr.N",
+    "manufacturer": "Toyota"
+  },
+  {
+    "name": "Nissan Silvia Q's (S13) '88",
+    "category": "Gr.N",
+    "manufacturer": "Nissan"
+  },
+  {
+    "name": "Mitsubishi Lancer Evolution III GSR '95",
+    "category": "Gr.N",
+    "manufacturer": "Mitsubishi"
+  },
+  {
+    "name": "Chevrolet Corvette ZR-1 (C4) '89",
+    "category": "Gr.N",
+    "manufacturer": "Chevrolet"
+  },
+  {
+    "name": "Nissan R92CP '92",
+    "category": "Gr.1",
+    "manufacturer": "Nissan"
+  },
+  {
+    "name": "Audi TT Coupé 3.2 quattro '03",
+    "category": "Gr.N",
+    "manufacturer": "Audi"
+  },
+  {
+    "name": "Mazda ɛ̃fini RX-7 Type R (FD) '91",
+    "category": "Gr.N",
+    "manufacturer": "Mazda"
+  },
+  {
+    "name": "Sauber Mercedes C9 '89",
+    "category": "Gr.1",
+    "manufacturer": "Mercedes-Benz"
+  }
+]
