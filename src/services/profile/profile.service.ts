@@ -72,7 +72,7 @@ const syncLeagueSeasonDriverProfileSnapshot = async (
 };
 
 // -- Profile Fields Constant -- //
-const PROFILE_FIELDS = "id, account_id, username, game_type, avatar_type, avatar_value";
+const PROFILE_FIELDS = "id, created_at, account_id, username, game_type, avatar_type, avatar_value";
 
 // -- Get Profiles by User ID -- //
 export const getProfilesByUserId = async (

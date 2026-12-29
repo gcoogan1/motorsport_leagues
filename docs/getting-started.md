@@ -56,3 +56,24 @@ npm run dev
 ```
 Open http://localhost:5173 in your browser. You should see the Motorsport Leagues app running.
 
+## AI Assistant
+
+The home page has a floating **AI Assistant** button fixed to the bottom-right
+corner, including while scrolling. It uses the base color, medium size, and
+outlined button style. Clicking it opens the assistant panel, which can be closed
+using the panel's close button. The assistant trigger is no longer part of the
+league page actions.
+
+User messages display their earliest-created profile's medium avatar beside
+the message bubble, with the username above the bubble. Assistant replies appear without bubbles. If the user has no
+profile, no profile header is shown.
+
+Chat supports GitHub-flavored Markdown tables with horizontally scrollable
+columns. Each row, including the header separator, must be on its own line:
+
+```markdown
+| Week | Track | Layout | Car Class |
+|------|-------|--------|-----------|
+| 1 | Circuit de Barcelona-Catalunya | GP Layout | Gr.4 |
+| 2 | Nürburgring | Sprint | Gr.3 |
+```

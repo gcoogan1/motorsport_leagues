@@ -1,9 +1,22 @@
 import type { RootState } from "@/store";
-import type { ProfileViewType } from "@/types/profile.types";
+import type { ProfileTable, ProfileViewType } from "@/types/profile.types";
 import { createSelector } from "@reduxjs/toolkit";
 
 // All user profiles
 export const selectAllProfiles = (state: RootState) => state.profile.data;
+
+export const selectFirstCreatedProfile = createSelector(
+  selectAllProfiles,
+  (profiles) =>
+    profiles?.reduce<ProfileTable | null>((first, profile) => {
+      if (!first) return profile;
+      if (!profile.created_at) return first;
+      if (!first.created_at) return profile;
+      return Date.parse(profile.created_at) < Date.parse(first.created_at)
+        ? profile
+        : first;
+    }, null) ?? null,
+);
 
 export const selectProfileById = (profileId: string) => (state: RootState) =>
   state.profile.data?.find((p) => p.id === profileId);
@@ -40,4 +53,3 @@ export const selectProfileViewType = () =>
     // Logged in, viewing someone else's profile
     return "member";
   };
-
